@@ -1,2103 +1,2103 @@
 {
   "velvet": {
     "count": 84,
-    "timestamp": "2026-11-22T04:23:54.159055"
+    "timestamp": "2026-11-29T05:00:03.667490"
   },
   "gimmemotifs": {
     "count": 1,
-    "timestamp": "2026-11-22T04:23:54.757757"
+    "timestamp": "2026-11-29T05:00:04.360097"
   },
   "vcflib": {
     "count": 1,
-    "timestamp": "2026-11-22T04:23:55.345078"
+    "timestamp": "2026-11-29T05:00:04.977143"
   },
   "msnbase": {
     "count": 3,
-    "timestamp": "2026-11-22T04:23:55.929085"
+    "timestamp": "2026-11-29T05:00:05.608076"
   },
   "jcvi": {
     "count": 29,
-    "timestamp": "2026-11-22T04:23:56.647937"
+    "timestamp": "2026-11-29T05:00:06.168117"
   },
   "bwa": {
-    "count": 109,
-    "timestamp": "2026-11-22T04:23:57.358736"
+    "count": 110,
+    "timestamp": "2026-11-29T05:00:06.812022"
   },
   "macs": {
     "count": 43,
-    "timestamp": "2026-11-22T04:23:58.792338"
+    "timestamp": "2026-11-29T05:00:07.997225"
   },
   "pymzml": {
     "count": 2,
-    "timestamp": "2026-11-22T04:23:59.388146"
+    "timestamp": "2026-11-29T05:00:08.547075"
   },
   "mothur": {
     "count": 40,
-    "timestamp": "2026-11-22T04:23:59.978557"
+    "timestamp": "2026-11-29T05:00:09.114049"
   },
   "hts-specs": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:01.160293"
+    "timestamp": "2026-11-29T05:00:10.225640"
   },
   "samtools": {
-    "count": 86,
-    "timestamp": "2026-11-22T04:24:01.778375"
+    "count": 87,
+    "timestamp": "2026-11-29T05:00:10.786518"
   },
   "htslib": {
     "count": 3,
-    "timestamp": "2026-11-22T04:24:02.361216"
+    "timestamp": "2026-11-29T05:00:11.421174"
   },
   "rforproteomics": {
     "count": 1,
-    "timestamp": "2026-11-22T04:24:03.698901"
+    "timestamp": "2026-11-29T05:00:12.559069"
   },
   "mast": {
-    "count": 503,
-    "timestamp": "2026-11-22T04:24:04.297567"
+    "count": 507,
+    "timestamp": "2026-11-29T05:00:13.198121"
   },
   "maldiquant": {
     "count": 4,
-    "timestamp": "2026-11-22T04:24:05.022649"
+    "timestamp": "2026-11-29T05:00:13.821259"
   },
   "pysamstats": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:06.321758"
+    "timestamp": "2026-11-29T05:00:15.357677"
   },
   "cobrapy": {
     "count": 8,
-    "timestamp": "2026-11-22T04:24:07.036625"
+    "timestamp": "2026-11-29T05:00:16.022664"
   },
   "cobratoolbox": {
     "count": 5,
-    "timestamp": "2026-11-22T04:24:07.633609"
+    "timestamp": "2026-11-29T05:00:17.095495"
   },
   "mdtraj": {
     "count": 2,
-    "timestamp": "2026-11-22T04:24:08.231841"
+    "timestamp": "2026-11-29T05:00:17.758645"
   },
   "swarm": {
     "count": 219,
-    "timestamp": "2026-11-22T04:24:08.820936"
+    "timestamp": "2026-11-29T05:00:18.318805"
   },
   "bowtie2": {
     "count": 52,
-    "timestamp": "2026-11-22T04:24:09.544823"
+    "timestamp": "2026-11-29T05:00:18.881870"
   },
   "ngless": {
     "count": 1,
-    "timestamp": "2026-11-22T04:24:10.121309"
+    "timestamp": "2026-11-29T05:00:19.442792"
   },
   "emperor": {
     "count": 12,
-    "timestamp": "2026-11-22T04:24:10.712249"
+    "timestamp": "2026-11-29T05:00:20.013125"
   },
   "teachingmaterial": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:12.259301"
+    "timestamp": "2026-11-29T05:00:21.158629"
   },
   "manta": {
     "count": 18,
-    "timestamp": "2026-11-22T04:24:13.124973"
+    "timestamp": "2026-11-29T05:00:21.720864"
   },
   "jannovar": {
     "count": 2,
-    "timestamp": "2026-11-22T04:24:13.853364"
+    "timestamp": "2026-11-29T05:00:22.284683"
   },
   "deeptools": {
     "count": 4,
-    "timestamp": "2026-11-22T04:24:14.438084"
+    "timestamp": "2026-11-29T05:00:23.051843"
   },
   "soapdenovo2": {
     "count": 11,
-    "timestamp": "2026-11-22T04:24:15.621118"
+    "timestamp": "2026-11-29T05:00:24.181525"
   },
   "fastaq": {
     "count": 4,
-    "timestamp": "2026-11-22T04:24:16.219916"
+    "timestamp": "2026-11-29T05:00:24.774416"
   },
   "pyfaidx": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:16.933347"
+    "timestamp": "2026-11-29T05:00:25.330192"
   },
   "vcfr": {
     "count": 5,
-    "timestamp": "2026-11-22T04:24:18.963537"
+    "timestamp": "2026-11-29T05:00:27.020226"
   },
   "pia": {
     "count": 16,
-    "timestamp": "2026-11-22T04:24:20.657552"
+    "timestamp": "2026-11-29T05:00:28.164772"
   },
   "delly": {
     "count": 9,
-    "timestamp": "2026-11-22T04:24:21.373846"
+    "timestamp": "2026-11-29T05:00:28.719033"
   },
   "pychron": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:21.957826"
+    "timestamp": "2026-11-29T05:00:29.344544"
   },
   "vcf2maf": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:22.539420"
+    "timestamp": "2026-11-29T05:00:29.900238"
   },
   "bwa-meth": {
     "count": 5,
-    "timestamp": "2026-11-22T04:24:23.128156"
+    "timestamp": "2026-11-29T05:00:30.667908"
   },
   "methylkit": {
-    "count": 6,
-    "timestamp": "2026-11-22T04:24:24.448728"
+    "count": 7,
+    "timestamp": "2026-11-29T05:00:31.901797"
   },
   "cljam": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:25.040587"
+    "timestamp": "2026-11-29T05:00:33.283210"
   },
   "openms": {
     "count": 57,
-    "timestamp": "2026-11-22T04:24:25.764682"
+    "timestamp": "2026-11-29T05:00:33.833471"
   },
   "genmod": {
     "count": 1,
-    "timestamp": "2026-11-22T04:24:26.351547"
+    "timestamp": "2026-11-29T05:00:34.426412"
   },
   "pysam": {
     "count": 2,
-    "timestamp": "2026-11-22T04:24:26.966934"
+    "timestamp": "2026-11-29T05:00:36.982192"
   },
   "xcms": {
     "count": 187,
-    "timestamp": "2026-11-22T04:24:27.567805"
+    "timestamp": "2026-11-29T05:00:37.680217"
   },
   "picard": {
     "count": 15,
-    "timestamp": "2026-11-22T04:24:28.292776"
+    "timestamp": "2026-11-29T05:00:39.084206"
   },
   "htsjdk": {
     "count": 1,
-    "timestamp": "2026-11-22T04:24:31.397529"
+    "timestamp": "2026-11-29T05:00:43.796153"
   },
   "snippy": {
     "count": 15,
-    "timestamp": "2026-11-22T04:24:31.993998"
+    "timestamp": "2026-11-29T05:00:44.353989"
   },
   "vsearch": {
     "count": 13,
-    "timestamp": "2026-11-22T04:24:32.707597"
+    "timestamp": "2026-11-29T05:00:45.003088"
   },
   "mgl-gpr": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:33.416227"
+    "timestamp": "2026-11-29T05:00:45.905506"
   },
   "chipseeker": {
     "count": 2,
-    "timestamp": "2026-11-22T04:24:34.184726"
+    "timestamp": "2026-11-29T05:00:46.479517"
   },
   "ptxqc": {
     "count": 2,
-    "timestamp": "2026-11-22T04:24:34.813971"
+    "timestamp": "2026-11-29T05:00:47.143721"
   },
   "eoulsan": {
     "count": 1,
-    "timestamp": "2026-11-22T04:24:35.998296"
+    "timestamp": "2026-11-29T05:00:48.294136"
   },
   "parsnp": {
     "count": 5,
-    "timestamp": "2026-11-22T04:24:36.717580"
+    "timestamp": "2026-11-29T05:00:48.856677"
   },
   "vcf-kit": {
     "count": 1,
-    "timestamp": "2026-11-22T04:24:37.327053"
+    "timestamp": "2026-11-29T05:00:49.413873"
   },
   "trinityrnaseq": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:38.045607"
+    "timestamp": "2026-11-29T05:00:50.044895"
   },
   "cataclysm-bn": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:39.474773"
+    "timestamp": "2026-11-29T05:00:51.186282"
   },
   "seqarray": {
     "count": 2,
-    "timestamp": "2026-11-22T04:24:40.184237"
+    "timestamp": "2026-11-29T05:00:51.749405"
   },
   "viral-ngs": {
     "count": 7,
-    "timestamp": "2026-11-22T04:24:41.355316"
+    "timestamp": "2026-11-29T05:00:52.863469"
   },
   "pygeno": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:41.945394"
+    "timestamp": "2026-11-29T05:00:53.424237"
   },
   "fella": {
     "count": 3,
-    "timestamp": "2026-11-22T04:24:43.268975"
+    "timestamp": "2026-11-29T05:00:54.581873"
   },
   "stringtie": {
     "count": 15,
-    "timestamp": "2026-11-22T04:24:43.978963"
+    "timestamp": "2026-11-29T05:00:55.145267"
   },
   "lofreq": {
     "count": 10,
-    "timestamp": "2026-11-22T04:24:44.692310"
+    "timestamp": "2026-11-29T05:00:55.704624"
   },
   "reads-for-assembly": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:45.898716"
+    "timestamp": "2026-11-29T05:00:56.822467"
   },
   "wiggleplotr": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:46.618518"
+    "timestamp": "2026-11-29T05:00:57.381331"
   },
   "gatk": {
-    "count": 156,
-    "timestamp": "2026-11-22T04:24:48.058832"
+    "count": 159,
+    "timestamp": "2026-11-29T05:00:58.507216"
   },
   "arioc": {
     "count": 3,
-    "timestamp": "2026-11-22T04:24:48.711904"
+    "timestamp": "2026-11-29T05:00:59.059710"
   },
   "sartools": {
     "count": 1,
-    "timestamp": "2026-11-22T04:24:49.297776"
+    "timestamp": "2026-11-29T05:00:59.626106"
   },
   "cpptraj": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:49.903476"
+    "timestamp": "2026-11-29T05:01:00.183713"
   },
   "dada2": {
     "count": 36,
-    "timestamp": "2026-11-22T04:24:50.627255"
+    "timestamp": "2026-11-29T05:01:00.773309"
   },
   "agi-bio": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:51.926100"
+    "timestamp": "2026-11-29T05:01:01.963537"
   },
   "octopus": {
-    "count": 40,
-    "timestamp": "2026-11-22T04:24:53.237368"
+    "count": 42,
+    "timestamp": "2026-11-29T05:01:03.139316"
   },
   "sleuth": {
     "count": 3,
-    "timestamp": "2026-11-22T04:24:54.537853"
+    "timestamp": "2026-11-29T05:01:04.255989"
   },
   "hicexplorer": {
     "count": 3,
-    "timestamp": "2026-11-22T04:24:55.122220"
+    "timestamp": "2026-11-29T05:01:04.822835"
   },
   "glypy": {
     "count": 1,
-    "timestamp": "2026-11-22T04:24:56.197412"
+    "timestamp": "2026-11-29T05:01:05.441266"
   },
   "bin": {
     "count": 282,
-    "timestamp": "2026-11-22T04:24:56.798555"
+    "timestamp": "2026-11-29T05:01:06.021130"
   },
   "metacompass": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:57.507779"
+    "timestamp": "2026-11-29T05:01:06.593168"
   },
   "biotoolbox": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:58.998314"
+    "timestamp": "2026-11-29T05:01:07.261933"
   },
   "mzqc": {
     "count": 1,
-    "timestamp": "2026-11-22T04:24:59.719810"
+    "timestamp": "2026-11-29T05:01:07.818798"
   },
   "metabolights": {
     "count": 66,
-    "timestamp": "2026-11-22T04:25:01.028241"
+    "timestamp": "2026-11-29T05:01:09.071610"
   },
   "mixcr": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:01.620351"
+    "timestamp": "2026-11-29T05:01:09.635927"
   },
   "redundans": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:02.220122"
+    "timestamp": "2026-11-29T05:01:10.200048"
   },
   "ddpcr": {
     "count": 71,
-    "timestamp": "2026-11-22T04:25:02.814551"
+    "timestamp": "2026-11-29T05:01:10.884285"
   },
   "vcfgo": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:03.401072"
+    "timestamp": "2026-11-29T05:01:11.448851"
   },
   "jaffa": {
-    "count": 2,
-    "timestamp": "2026-11-22T04:25:04.114370"
+    "count": 3,
+    "timestamp": "2026-11-29T05:01:12.006268"
   },
   "chip-atlas": {
     "count": 8,
-    "timestamp": "2026-11-22T04:25:05.424566"
+    "timestamp": "2026-11-29T05:01:13.123145"
   },
   "vcfanno": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:06.143376"
+    "timestamp": "2026-11-29T05:01:13.749660"
   },
   "hicpeaks": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:06.726059"
+    "timestamp": "2026-11-29T05:01:14.374378"
   },
   "pypdb": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:07.443427"
+    "timestamp": "2026-11-29T05:01:14.921003"
   },
   "basics": {
-    "count": 169,
-    "timestamp": "2026-11-22T04:25:08.045382"
+    "count": 170,
+    "timestamp": "2026-11-29T05:01:15.489839"
   },
   "seurat": {
-    "count": 133,
-    "timestamp": "2026-11-22T04:25:09.495070"
+    "count": 134,
+    "timestamp": "2026-11-29T05:01:16.615111"
   },
   "singlem": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:10.222123"
+    "timestamp": "2026-11-29T05:01:17.168183"
   },
   "vcf-validator": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:10.805604"
+    "timestamp": "2026-11-29T05:01:17.722979"
   },
   "reg-gen": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:11.520588"
+    "timestamp": "2026-11-29T05:01:18.292162"
   },
   "biscuit": {
     "count": 3,
-    "timestamp": "2026-11-22T04:25:12.121446"
+    "timestamp": "2026-11-29T05:01:18.850638"
   },
   "tiddit": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:12.736540"
+    "timestamp": "2026-11-29T05:01:19.471376"
   },
   "training-material": {
     "count": 8,
-    "timestamp": "2026-11-22T04:25:13.324006"
+    "timestamp": "2026-11-29T05:01:20.036845"
   },
   "i18n-extract": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:14.040258"
+    "timestamp": "2026-11-29T05:01:20.598247"
   },
   "peddy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:14.648952"
+    "timestamp": "2026-11-29T05:01:21.172220"
   },
   "stochpy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:15.876407"
+    "timestamp": "2026-11-29T05:01:22.547743"
   },
   "mztab": {
     "count": 15,
-    "timestamp": "2026-11-22T04:25:16.606140"
+    "timestamp": "2026-11-29T05:01:23.101715"
   },
   "cyvcf2": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:17.334583"
+    "timestamp": "2026-11-29T05:01:23.657012"
   },
   "compomics-utilities": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:17.956632"
+    "timestamp": "2026-11-29T05:01:24.221324"
   },
   "searchgui": {
     "count": 13,
-    "timestamp": "2026-11-22T04:25:18.889253"
+    "timestamp": "2026-11-29T05:01:24.775014"
   },
   "peptide-shaker": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:19.473750"
+    "timestamp": "2026-11-29T05:01:25.334452"
   },
   "mikado": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:20.083854"
+    "timestamp": "2026-11-29T05:01:25.967156"
   },
   "camisim": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:20.668793"
+    "timestamp": "2026-11-29T05:01:26.535261"
   },
   "frogs": {
     "count": 106,
-    "timestamp": "2026-11-22T04:25:21.392096"
+    "timestamp": "2026-11-29T05:01:27.157042"
   },
   "pyqms": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:22.126607"
+    "timestamp": "2026-11-29T05:01:27.715832"
   },
   "thermo-raw-file-reader": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:22.708365"
+    "timestamp": "2026-11-29T05:01:28.341265"
   },
   "ursgal": {
     "count": 3,
-    "timestamp": "2026-11-22T04:25:23.311516"
+    "timestamp": "2026-11-29T05:01:28.903836"
   },
   "brainpy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:23.895152"
+    "timestamp": "2026-11-29T05:01:30.798845"
   },
   "causalpath": {
     "count": 4,
-    "timestamp": "2026-11-22T04:25:24.618502"
+    "timestamp": "2026-11-29T05:01:31.617058"
   },
   "hail": {
     "count": 8,
-    "timestamp": "2026-11-22T04:25:25.211143"
+    "timestamp": "2026-11-29T05:01:32.216822"
   },
   "bismark": {
-    "count": 14,
-    "timestamp": "2026-11-22T04:25:26.517321"
+    "count": 15,
+    "timestamp": "2026-11-29T05:01:33.565256"
   },
   "tximport": {
     "count": 2,
-    "timestamp": "2026-11-22T04:25:27.232467"
+    "timestamp": "2026-11-29T05:01:34.129724"
   },
   "get_homologues": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:29.123040"
+    "timestamp": "2026-11-29T05:01:35.860042"
   },
   "protigy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:30.443780"
+    "timestamp": "2026-11-29T05:01:36.972039"
   },
   "psi-ms-cv": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:31.024495"
+    "timestamp": "2026-11-29T05:01:37.562923"
   },
   "juicer": {
     "count": 9,
-    "timestamp": "2026-11-22T04:25:32.233044"
+    "timestamp": "2026-11-29T05:01:38.695974"
   },
   "cooler": {
     "count": 33,
-    "timestamp": "2026-11-22T04:25:32.949035"
+    "timestamp": "2026-11-29T05:01:39.250374"
   },
   "msgfplus": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:34.876641"
+    "timestamp": "2026-11-29T05:01:40.973181"
   },
   "calour": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:35.633975"
+    "timestamp": "2026-11-29T05:01:41.520487"
   },
   "ms_deisotope": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:37.537982"
+    "timestamp": "2026-11-29T05:01:44.081314"
   },
   "alfred": {
     "count": 15,
-    "timestamp": "2026-11-22T04:25:38.126866"
+    "timestamp": "2026-11-29T05:01:44.940039"
   },
   "seqkit": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:38.845371"
+    "timestamp": "2026-11-29T05:01:45.683066"
   },
   "sequana": {
     "count": 2,
-    "timestamp": "2026-11-22T04:25:39.575852"
+    "timestamp": "2026-11-29T05:01:46.246587"
   },
   "tools-metabolomics": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:41.619549"
+    "timestamp": "2026-11-29T05:01:47.965254"
   },
   "assemblytics": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:43.051024"
+    "timestamp": "2026-11-29T05:01:49.094366"
   },
   "yingtools2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:43.636581"
+    "timestamp": "2026-11-29T05:01:49.718888"
   },
   "famsa": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:44.227072"
+    "timestamp": "2026-11-29T05:01:50.272656"
   },
   "snakepipes": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:44.861105"
+    "timestamp": "2026-11-29T05:01:50.843794"
   },
   "svdb": {
     "count": 3,
-    "timestamp": "2026-11-22T04:25:45.578009"
+    "timestamp": "2026-11-29T05:01:51.558618"
   },
   "seqan3": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:46.881009"
+    "timestamp": "2026-11-29T05:01:52.681835"
   },
   "pharmcat": {
     "count": 2,
-    "timestamp": "2026-11-22T04:25:47.595823"
+    "timestamp": "2026-11-29T05:01:53.257262"
   },
   "higlass": {
     "count": 2,
-    "timestamp": "2026-11-22T04:25:48.335130"
+    "timestamp": "2026-11-29T05:01:53.824287"
   },
   "kraken-biom": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:48.915342"
+    "timestamp": "2026-11-29T05:01:54.385642"
   },
   "mzspeclib": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:49.509587"
+    "timestamp": "2026-11-29T05:01:54.940542"
   },
   "getorganelle": {
     "count": 3,
-    "timestamp": "2026-11-22T04:25:50.230960"
+    "timestamp": "2026-11-29T05:01:55.497295"
   },
   "mages": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:51.670676"
+    "timestamp": "2026-11-29T05:01:56.690076"
   },
   "bracken": {
     "count": 8,
-    "timestamp": "2026-11-22T04:25:52.393097"
+    "timestamp": "2026-11-29T05:01:57.252287"
   },
   "pepatac": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:53.108797"
+    "timestamp": "2026-11-29T05:01:57.796731"
   },
   "gecko": {
-    "count": 33,
-    "timestamp": "2026-11-22T04:25:55.020534"
+    "count": 34,
+    "timestamp": "2026-11-29T05:01:59.672698"
   },
   "single-cell-pseudotime": {
     "count": 4,
-    "timestamp": "2026-11-22T04:25:55.764070"
+    "timestamp": "2026-11-29T05:02:00.226576"
   },
   "ribbon": {
     "count": 44,
-    "timestamp": "2026-11-22T04:25:56.478628"
+    "timestamp": "2026-11-29T05:02:00.793534"
   },
   "varlociraptor": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:57.058736"
+    "timestamp": "2026-11-29T05:02:01.341285"
   },
   "st_pipeline": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:59.667702"
+    "timestamp": "2026-11-29T05:02:03.058933"
   },
   "orgmassspecr": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:00.397421"
+    "timestamp": "2026-11-29T05:02:03.613450"
   },
   "hapcut2": {
     "count": 3,
-    "timestamp": "2026-11-22T04:26:01.713892"
+    "timestamp": "2026-11-29T05:02:04.736275"
   },
   "metagraph": {
     "count": 9,
-    "timestamp": "2026-11-22T04:26:02.903226"
+    "timestamp": "2026-11-29T05:02:05.879097"
   },
   "sns": {
     "count": 30,
-    "timestamp": "2026-11-22T04:26:04.085958"
+    "timestamp": "2026-11-29T05:02:06.991167"
   },
   "metaworkflow": {
     "count": 1,
-    "timestamp": "2026-11-22T04:26:04.686696"
+    "timestamp": "2026-11-29T05:02:07.545530"
   },
   "mzlib": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:06.005361"
+    "timestamp": "2026-11-29T05:02:08.136021"
   },
   "scrna-tools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:06.592989"
+    "timestamp": "2026-11-29T05:02:08.692225"
   },
   "vcfpy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:07.313563"
+    "timestamp": "2026-11-29T05:02:09.236767"
   },
   "pmartr": {
     "count": 3,
-    "timestamp": "2026-11-22T04:26:07.898039"
+    "timestamp": "2026-11-29T05:02:09.810864"
   },
   "drep": {
-    "count": 1,
-    "timestamp": "2026-11-22T04:26:08.622892"
+    "count": 2,
+    "timestamp": "2026-11-29T05:02:10.353183"
   },
   "teamteri": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:09.211744"
+    "timestamp": "2026-11-29T05:02:10.906215"
   },
   "splatter": {
     "count": 1,
-    "timestamp": "2026-11-22T04:26:09.930091"
+    "timestamp": "2026-11-29T05:02:11.469091"
   },
   "isescan": {
     "count": 1,
-    "timestamp": "2026-11-22T04:26:11.240942"
+    "timestamp": "2026-11-29T05:02:12.620094"
   },
   "md-task": {
     "count": 2,
-    "timestamp": "2026-11-22T04:26:12.685773"
+    "timestamp": "2026-11-29T05:02:13.738005"
   },
   "lcdb-wf": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:13.985073"
+    "timestamp": "2026-11-29T05:02:14.841369"
   },
   "enrichm": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:14.575952"
+    "timestamp": "2026-11-29T05:02:15.390666"
   },
   "atlas": {
-    "count": 5463,
-    "timestamp": "2026-11-22T04:26:15.176527"
+    "count": 5480,
+    "timestamp": "2026-11-29T05:02:15.953397"
   },
   "maven": {
     "count": 14,
-    "timestamp": "2026-11-22T04:26:15.939608"
+    "timestamp": "2026-11-29T05:02:16.516570"
   },
   "metamorpheus": {
     "count": 20,
-    "timestamp": "2026-11-22T04:26:16.674781"
+    "timestamp": "2026-11-29T05:02:17.175530"
   },
   "genomehubs": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:17.393363"
+    "timestamp": "2026-11-29T05:02:17.734726"
   },
   "scanpy": {
     "count": 19,
-    "timestamp": "2026-11-22T04:26:18.138597"
+    "timestamp": "2026-11-29T05:02:18.377079"
   },
   "metacache": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:18.901319"
+    "timestamp": "2026-11-29T05:02:18.929757"
   },
   "mtbseq_source": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:19.488567"
+    "timestamp": "2026-11-29T05:02:19.480561"
   },
   "pairtools": {
     "count": 3,
-    "timestamp": "2026-11-22T04:26:20.209928"
+    "timestamp": "2026-11-29T05:02:20.034324"
   },
   "philosopher": {
     "count": 11,
-    "timestamp": "2026-11-22T04:26:20.946820"
+    "timestamp": "2026-11-29T05:02:20.583805"
   },
   "miceco": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:21.549651"
+    "timestamp": "2026-11-29T05:02:21.144357"
   },
   "flashweave.jl": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:22.272339"
+    "timestamp": "2026-11-29T05:02:21.692456"
   },
   "panoply": {
     "count": 30,
-    "timestamp": "2026-11-22T04:26:22.864836"
+    "timestamp": "2026-11-29T05:02:22.275536"
   },
   "stitch": {
     "count": 97,
-    "timestamp": "2026-11-22T04:26:24.389417"
+    "timestamp": "2026-11-29T05:02:23.545377"
   },
   "ideal": {
-    "count": 2151,
-    "timestamp": "2026-11-22T04:26:24.988865"
+    "count": 2155,
+    "timestamp": "2026-11-29T05:02:24.111387"
   },
   "ms2pip": {
     "count": 13,
-    "timestamp": "2026-11-22T04:26:25.710829"
+    "timestamp": "2026-11-29T05:02:24.664750"
   },
   "mzkit": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:26.292459"
+    "timestamp": "2026-11-29T05:02:25.223371"
   },
   "decontam": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:28.185837"
+    "timestamp": "2026-11-29T05:02:26.935347"
   },
   "fqless": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:28.760783"
+    "timestamp": "2026-11-29T05:02:27.564823"
   },
   "pheniqs": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:29.478967"
+    "timestamp": "2026-11-29T05:02:28.171801"
   },
   "sv-callers": {
     "count": 36,
-    "timestamp": "2026-11-22T04:26:30.074448"
+    "timestamp": "2026-11-29T05:02:28.731902"
   },
   "degust": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:30.797445"
+    "timestamp": "2026-11-29T05:02:29.287616"
   },
   "pyflow-chipseq": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:31.777877"
+    "timestamp": "2026-11-29T05:02:29.873330"
   },
   "pagoda2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:32.487083"
+    "timestamp": "2026-11-29T05:02:30.500055"
   },
   "flashlfq": {
     "count": 6,
-    "timestamp": "2026-11-22T04:26:33.212872"
+    "timestamp": "2026-11-29T05:02:31.053732"
   },
   "fragpipe": {
     "count": 59,
-    "timestamp": "2026-11-22T04:26:34.526344"
+    "timestamp": "2026-11-29T05:02:32.164834"
   },
   "graphtyper": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:36.459024"
+    "timestamp": "2026-11-29T05:02:33.925849"
   },
   "sirius": {
     "count": 61,
-    "timestamp": "2026-11-22T04:26:37.050462"
+    "timestamp": "2026-11-29T05:02:34.496278"
   },
   "fastq_utils": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:37.772338"
+    "timestamp": "2026-11-29T05:02:35.077893"
   },
   "metaboseek": {
     "count": 1,
-    "timestamp": "2026-11-22T04:26:38.388308"
+    "timestamp": "2026-11-29T05:02:35.665802"
   },
   "admixturepipeline": {
     "count": 1,
-    "timestamp": "2026-11-22T04:26:39.829093"
+    "timestamp": "2026-11-29T05:02:36.786646"
   },
   "dmrseq": {
     "count": 1,
-    "timestamp": "2026-11-22T04:26:40.541697"
+    "timestamp": "2026-11-29T05:02:37.413560"
   },
   "cellranger": {
     "count": 6,
-    "timestamp": "2026-11-22T04:26:41.257356"
+    "timestamp": "2026-11-29T05:02:37.965199"
   },
   "seq2hla": {
     "count": 1,
-    "timestamp": "2026-11-22T04:26:42.558617"
+    "timestamp": "2026-11-29T05:02:39.123786"
   },
   "recentrifuge": {
     "count": 2,
-    "timestamp": "2026-11-22T04:26:43.545375"
+    "timestamp": "2026-11-29T05:02:39.688799"
   },
   "purecn": {
-    "count": 1,
-    "timestamp": "2026-11-22T04:26:44.139962"
+    "count": 0,
+    "timestamp": "2026-11-29T05:02:40.224583"
   },
   "vcf2fasta": {
     "count": 1,
-    "timestamp": "2026-11-22T04:26:44.728157"
+    "timestamp": "2026-11-29T05:02:40.779101"
   },
   "metagenomescope": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:45.318243"
+    "timestamp": "2026-11-29T05:02:41.333418"
   },
   "anndata": {
     "count": 9,
-    "timestamp": "2026-11-22T04:26:45.908841"
+    "timestamp": "2026-11-29T05:02:41.894407"
   },
   "vcf2dis": {
     "count": 1,
-    "timestamp": "2026-11-22T04:26:46.495459"
+    "timestamp": "2026-11-29T05:02:42.456722"
   },
   "amber": {
     "count": 120,
-    "timestamp": "2026-11-22T04:26:47.272342"
+    "timestamp": "2026-11-29T05:02:43.081412"
   },
   "mosdepth": {
     "count": 3,
-    "timestamp": "2026-11-22T04:26:47.867671"
+    "timestamp": "2026-11-29T05:02:43.641534"
   },
   "ms2rescore": {
     "count": 10,
-    "timestamp": "2026-11-22T04:26:49.537090"
+    "timestamp": "2026-11-29T05:02:44.850800"
   },
   "idep": {
     "count": 7,
-    "timestamp": "2026-11-22T04:26:50.128510"
+    "timestamp": "2026-11-29T05:02:45.418466"
   },
   "scvi-tools": {
     "count": 3,
-    "timestamp": "2026-11-22T04:26:50.712797"
+    "timestamp": "2026-11-29T05:02:45.995752"
   },
   "armor": {
     "count": 11,
-    "timestamp": "2026-11-22T04:26:51.311366"
+    "timestamp": "2026-11-29T05:02:46.560237"
   },
   "vgp-assembly": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:51.895420"
+    "timestamp": "2026-11-29T05:02:47.142245"
   },
   "medusa": {
     "count": 29,
-    "timestamp": "2026-11-22T04:26:52.615731"
+    "timestamp": "2026-11-29T05:02:47.704955"
   },
   "cellxgene": {
     "count": 8,
-    "timestamp": "2026-11-22T04:26:53.801668"
+    "timestamp": "2026-11-29T05:02:48.818137"
   },
   "rna-seq-star-deseq2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:54.965941"
+    "timestamp": "2026-11-29T05:02:50.032828"
   },
   "msstatstmt": {
-    "count": 6,
-    "timestamp": "2026-11-22T04:26:55.679943"
+    "count": 7,
+    "timestamp": "2026-11-29T05:02:50.598954"
   },
   "deqms": {
     "count": 9,
-    "timestamp": "2026-11-22T04:26:56.301051"
+    "timestamp": "2026-11-29T05:02:51.161571"
   },
   "biojupies": {
     "count": 3,
-    "timestamp": "2026-11-22T04:26:57.667434"
+    "timestamp": "2026-11-29T05:02:52.420177"
   },
   "pdv": {
     "count": 8,
-    "timestamp": "2026-11-22T04:26:58.253318"
+    "timestamp": "2026-11-29T05:02:53.038110"
   },
   "deseq2": {
-    "count": 217,
-    "timestamp": "2026-11-22T04:26:58.973585"
+    "count": 219,
+    "timestamp": "2026-11-29T05:02:53.630605"
   },
   "bamtofastq": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:00.394872"
+    "timestamp": "2026-11-29T05:02:54.753823"
   },
   "sscclust": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:01.017032"
+    "timestamp": "2026-11-29T05:02:55.309115"
   },
   "isee": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:01.609989"
+    "timestamp": "2026-11-29T05:02:55.864916"
   },
   "aldy": {
     "count": 5,
-    "timestamp": "2026-11-22T04:27:02.801428"
+    "timestamp": "2026-11-29T05:02:57.026492"
   },
   "plink2": {
     "count": 2,
-    "timestamp": "2026-11-22T04:27:03.395245"
+    "timestamp": "2026-11-29T05:02:57.619580"
   },
   "fastqc": {
-    "count": 24,
-    "timestamp": "2026-11-22T04:27:03.987565"
+    "count": 26,
+    "timestamp": "2026-11-29T05:02:58.234960"
   },
   "arcsv": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:04.703794"
+    "timestamp": "2026-11-29T05:02:58.802210"
   },
   "masurca": {
     "count": 11,
-    "timestamp": "2026-11-22T04:27:05.421998"
+    "timestamp": "2026-11-29T05:02:59.430142"
   },
   "fasten": {
     "count": 2,
-    "timestamp": "2026-11-22T04:27:06.867102"
+    "timestamp": "2026-11-29T05:03:00.553613"
   },
   "npyc-toolbox": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:07.581636"
+    "timestamp": "2026-11-29T05:03:01.109264"
   },
   "ampumi": {
     "count": 2,
-    "timestamp": "2026-11-22T04:27:08.221508"
+    "timestamp": "2026-11-29T05:03:01.736752"
   },
   "bamnostic": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:08.959231"
+    "timestamp": "2026-11-29T05:03:02.308668"
   },
   "sesame": {
     "count": 77,
-    "timestamp": "2026-11-22T04:27:09.683727"
+    "timestamp": "2026-11-29T05:03:02.940694"
   },
   "patroon": {
     "count": 3,
-    "timestamp": "2026-11-22T04:27:10.997804"
+    "timestamp": "2026-11-29T05:03:04.214312"
   },
   "startrac": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:11.726900"
+    "timestamp": "2026-11-29T05:03:04.764369"
   },
   "pyscenic": {
-    "count": 14,
-    "timestamp": "2026-11-22T04:27:12.342248"
+    "count": 15,
+    "timestamp": "2026-11-29T05:03:05.338116"
   },
   "tpmcalculator": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:13.030395"
+    "timestamp": "2026-11-29T05:03:05.895607"
   },
   "methylseq": {
     "count": 24,
-    "timestamp": "2026-11-22T04:27:13.762825"
+    "timestamp": "2026-11-29T05:03:06.456525"
   },
   "fq": {
     "count": 23,
-    "timestamp": "2026-11-22T04:27:14.374300"
+    "timestamp": "2026-11-29T05:03:07.019504"
   },
   "pwiz": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:15.094222"
+    "timestamp": "2026-11-29T05:03:07.575857"
   },
   "diann": {
     "count": 86,
-    "timestamp": "2026-11-22T04:27:15.691002"
+    "timestamp": "2026-11-29T05:03:08.214769"
   },
   "scrattch.vis": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:16.318733"
+    "timestamp": "2026-11-29T05:03:08.766203"
   },
   "massbank-data": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:16.983948"
+    "timestamp": "2026-11-29T05:03:09.408153"
   },
   "ccmetagen": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:18.161757"
+    "timestamp": "2026-11-29T05:03:10.592950"
   },
   "normalyzerde": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:18.753413"
+    "timestamp": "2026-11-29T05:03:11.149117"
   },
   "rnaseq": {
-    "count": 6762,
-    "timestamp": "2026-11-22T04:27:19.772283"
+    "count": 6790,
+    "timestamp": "2026-11-29T05:03:11.737748"
   },
   "hic_tools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:20.485261"
+    "timestamp": "2026-11-29T05:03:12.296806"
   },
   "hickit": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:21.825653"
+    "timestamp": "2026-11-29T05:03:13.464318"
   },
   "pfind3": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:22.555556"
+    "timestamp": "2026-11-29T05:03:14.020170"
   },
   "isocor": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:23.132630"
+    "timestamp": "2026-11-29T05:03:14.587968"
   },
   "truvari": {
     "count": 3,
-    "timestamp": "2026-11-22T04:27:23.880871"
+    "timestamp": "2026-11-29T05:03:15.136841"
   },
   "bindash": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:25.801856"
+    "timestamp": "2026-11-29T05:03:16.950100"
   },
   "vatools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:26.391440"
+    "timestamp": "2026-11-29T05:03:17.501265"
   },
   "mummichog": {
     "count": 47,
-    "timestamp": "2026-11-22T04:27:26.982723"
+    "timestamp": "2026-11-29T05:03:18.059598"
   },
   "chipseq": {
     "count": 1322,
-    "timestamp": "2026-11-22T04:27:27.698890"
+    "timestamp": "2026-11-29T05:03:18.682604"
   },
   "pbsv": {
     "count": 5,
-    "timestamp": "2026-11-22T04:27:29.028590"
+    "timestamp": "2026-11-29T05:03:19.876593"
   },
   "crispresso2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:29.811448"
+    "timestamp": "2026-11-29T05:03:20.460030"
   },
   "cloops2": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:30.539076"
+    "timestamp": "2026-11-29T05:03:21.017961"
   },
   "gnpsdocumentation": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:31.841645"
+    "timestamp": "2026-11-29T05:03:22.965969"
   },
   "mag": {
     "count": 98,
-    "timestamp": "2026-11-22T04:27:32.443105"
+    "timestamp": "2026-11-29T05:03:23.526217"
   },
   "crispritz": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:33.029153"
+    "timestamp": "2026-11-29T05:03:24.118527"
   },
   "microbiomer": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:33.737155"
+    "timestamp": "2026-11-29T05:03:24.675902"
   },
   "ptrimmer": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:34.458462"
+    "timestamp": "2026-11-29T05:03:25.231836"
   },
   "10x_snakepipe": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:35.757729"
+    "timestamp": "2026-11-29T05:03:26.341767"
   },
   "flair": {
     "count": 18,
-    "timestamp": "2026-11-22T04:27:36.348816"
+    "timestamp": "2026-11-29T05:03:26.909386"
   },
   "proteomics-sample-metadata": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:37.101857"
+    "timestamp": "2026-11-29T05:03:27.483403"
   },
   "mfapy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:37.697834"
+    "timestamp": "2026-11-29T05:03:28.057290"
   },
   "sctransform": {
     "count": 3,
-    "timestamp": "2026-11-22T04:27:38.291544"
+    "timestamp": "2026-11-29T05:03:28.608003"
   },
   "doubletfinder": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:39.014607"
+    "timestamp": "2026-11-29T05:03:29.196697"
   },
   "metaspace": {
     "count": 14,
-    "timestamp": "2026-11-22T04:27:39.740043"
+    "timestamp": "2026-11-29T05:03:29.824415"
   },
   "diffxpy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:41.025823"
+    "timestamp": "2026-11-29T05:03:30.979887"
   },
   "pandora": {
     "count": 27,
-    "timestamp": "2026-11-22T04:27:41.616949"
+    "timestamp": "2026-11-29T05:03:31.543897"
   },
   "metgem": {
     "count": 3,
-    "timestamp": "2026-11-22T04:27:43.059721"
+    "timestamp": "2026-11-29T05:03:32.726596"
   },
   "amon": {
     "count": 3,
-    "timestamp": "2026-11-22T04:27:43.649078"
+    "timestamp": "2026-11-29T05:03:33.315150"
   },
   "xtea": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:44.376432"
+    "timestamp": "2026-11-29T05:03:33.864355"
   },
   "do-ms": {
     "count": 3,
-    "timestamp": "2026-11-22T04:27:44.962415"
+    "timestamp": "2026-11-29T05:03:34.487506"
   },
   "isicle": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:46.291507"
+    "timestamp": "2026-11-29T05:03:35.814966"
   },
   "genomicsdb": {
     "count": 3,
-    "timestamp": "2026-11-22T04:27:47.001372"
+    "timestamp": "2026-11-29T05:03:36.445954"
   },
   "nanocompore": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:47.595175"
+    "timestamp": "2026-11-29T05:03:37.040307"
   },
   "fastq-screen": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:48.175426"
+    "timestamp": "2026-11-29T05:03:37.614458"
   },
   "somalier": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:48.765446"
+    "timestamp": "2026-11-29T05:03:38.190731"
   },
   "splotch": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:49.353779"
+    "timestamp": "2026-11-29T05:03:38.751377"
   },
   "parserng": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:49.950735"
+    "timestamp": "2026-11-29T05:03:39.362839"
   },
   "peca": {
     "count": 4,
-    "timestamp": "2026-11-22T04:27:50.685053"
+    "timestamp": "2026-11-29T05:03:39.921943"
   },
   "cpsr": {
     "count": 2,
-    "timestamp": "2026-11-22T04:27:51.360700"
+    "timestamp": "2026-11-29T05:03:40.545420"
   },
   "sigprofilertopography": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:52.600037"
+    "timestamp": "2026-11-29T05:03:41.731724"
   },
   "tradeseq": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:53.339978"
+    "timestamp": "2026-11-29T05:03:42.283970"
   },
   "ganon": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:53.927857"
+    "timestamp": "2026-11-29T05:03:42.840945"
   },
   "ppx": {
     "count": 10,
-    "timestamp": "2026-11-22T04:27:54.642500"
+    "timestamp": "2026-11-29T05:03:43.407486"
   },
   "vcf-js": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:55.370404"
+    "timestamp": "2026-11-29T05:03:43.959363"
   },
   "prolfqua": {
     "count": 3,
-    "timestamp": "2026-11-22T04:27:56.586672"
+    "timestamp": "2026-11-29T05:03:45.135842"
   },
   "ampliseq": {
-    "count": 43,
-    "timestamp": "2026-11-22T04:27:57.786627"
+    "count": 44,
+    "timestamp": "2026-11-29T05:03:46.343734"
   },
   "rnafusion": {
     "count": 2,
-    "timestamp": "2026-11-22T04:28:00.036047"
+    "timestamp": "2026-11-29T05:03:48.063270"
   },
   "fishpond": {
     "count": 1,
-    "timestamp": "2026-11-22T04:28:00.622317"
+    "timestamp": "2026-11-29T05:03:48.683365"
   },
   "nplinker": {
     "count": 3,
-    "timestamp": "2026-11-22T04:28:01.924343"
+    "timestamp": "2026-11-29T05:03:49.797453"
   },
   "mhcquant": {
     "count": 1,
-    "timestamp": "2026-11-22T04:28:02.646192"
+    "timestamp": "2026-11-29T05:03:50.365971"
   },
   "referenceseeker": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:03.966225"
+    "timestamp": "2026-11-29T05:03:51.484925"
   },
   "muscat": {
     "count": 16,
-    "timestamp": "2026-11-22T04:28:04.558958"
+    "timestamp": "2026-11-29T05:03:52.167207"
   },
   "atacseq": {
-    "count": 474,
-    "timestamp": "2026-11-22T04:28:05.152558"
+    "count": 479,
+    "timestamp": "2026-11-29T05:03:52.725974"
   },
   "cpgtools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:06.131637"
+    "timestamp": "2026-11-29T05:03:53.345633"
   },
   "qurro": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:06.852117"
+    "timestamp": "2026-11-29T05:03:53.896242"
   },
   "pema": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:07.765225"
+    "timestamp": "2026-11-29T05:03:54.519129"
   },
   "animalcules": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:08.366407"
+    "timestamp": "2026-11-29T05:03:55.077505"
   },
   "ntedit": {
     "count": 2,
-    "timestamp": "2026-11-22T04:28:09.670927"
+    "timestamp": "2026-11-29T05:03:56.199648"
   },
   "spectrum_utils": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:10.418023"
+    "timestamp": "2026-11-29T05:03:56.774913"
   },
   "icellr": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:11.174272"
+    "timestamp": "2026-11-29T05:03:57.345390"
   },
   "rna-seq-kallisto-sleuth": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:11.761020"
+    "timestamp": "2026-11-29T05:03:57.908858"
   },
   "run_dbcan": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:13.824041"
+    "timestamp": "2026-11-29T05:03:59.661810"
   },
   "socru": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:14.545536"
+    "timestamp": "2026-11-29T05:04:00.225969"
   },
   "no-floaters": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:15.135409"
+    "timestamp": "2026-11-29T05:04:00.790297"
   },
   "dicey": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:15.858486"
+    "timestamp": "2026-11-29T05:04:01.354991"
   },
   "sccoda": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:16.450493"
+    "timestamp": "2026-11-29T05:04:01.919289"
   },
   "trackintel": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:17.049147"
+    "timestamp": "2026-11-29T05:04:02.478372"
   },
   "methrix": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:17.635787"
+    "timestamp": "2026-11-29T05:04:03.095620"
   },
   "freud": {
     "count": 1,
-    "timestamp": "2026-11-22T04:28:18.354332"
+    "timestamp": "2026-11-29T05:04:03.721536"
   },
   "msfragger": {
     "count": 49,
-    "timestamp": "2026-11-22T04:28:20.736549"
+    "timestamp": "2026-11-29T05:04:06.059020"
   },
   "mgse": {
     "count": 2,
-    "timestamp": "2026-11-22T04:28:22.175860"
+    "timestamp": "2026-11-29T05:04:07.252583"
   },
   "deeplc": {
     "count": 9,
-    "timestamp": "2026-11-22T04:28:22.920626"
+    "timestamp": "2026-11-29T05:04:07.821163"
   },
   "dram": {
     "count": 4,
-    "timestamp": "2026-11-22T04:28:23.586671"
+    "timestamp": "2026-11-29T05:04:08.377270"
   },
   "dittoseq": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:24.312786"
+    "timestamp": "2026-11-29T05:04:08.959537"
   },
   "cellbender": {
     "count": 2,
-    "timestamp": "2026-11-22T04:28:24.911213"
+    "timestamp": "2026-11-29T05:04:09.530097"
   },
   "bwa-mem2": {
     "count": 2,
-    "timestamp": "2026-11-22T04:28:25.495076"
+    "timestamp": "2026-11-29T05:04:10.122743"
   },
   "sg-nex-data": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:26.081390"
+    "timestamp": "2026-11-29T05:04:10.780559"
   },
   "bioinf-commons": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:26.665952"
+    "timestamp": "2026-11-29T05:04:11.343563"
   },
   "pridepy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:27.988717"
+    "timestamp": "2026-11-29T05:04:12.467053"
   },
   "souporcell": {
     "count": 2,
-    "timestamp": "2026-11-22T04:28:29.755808"
+    "timestamp": "2026-11-29T05:04:14.159924"
   },
   "pyfastx": {
     "count": 1,
-    "timestamp": "2026-11-22T04:28:30.335646"
+    "timestamp": "2026-11-29T05:04:14.746919"
   },
   "basevar": {
     "count": 1,
-    "timestamp": "2026-11-22T04:28:31.079459"
+    "timestamp": "2026-11-29T05:04:15.372835"
   },
   "ucscxenatools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:31.671460"
+    "timestamp": "2026-11-29T05:04:15.945572"
   },
   "wgbs_tools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:32.397504"
+    "timestamp": "2026-11-29T05:04:16.547128"
   },
   "spectra": {
-    "count": 4863,
-    "timestamp": "2026-11-22T04:28:32.989780"
+    "count": 4869,
+    "timestamp": "2026-11-29T05:04:17.108923"
   },
   "scrnaseq": {
-    "count": 1730,
-    "timestamp": "2026-11-22T04:28:33.600716"
+    "count": 1741,
+    "timestamp": "2026-11-29T05:04:17.740100"
   },
   "hic": {
-    "count": 1113,
-    "timestamp": "2026-11-22T04:28:34.196573"
+    "count": 1116,
+    "timestamp": "2026-11-29T05:04:18.367515"
   },
   "proteomicslfq": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:34.915228"
+    "timestamp": "2026-11-29T05:04:18.989885"
   },
   "nanocaller": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:35.635703"
+    "timestamp": "2026-11-29T05:04:19.539289"
   },
   "cell2cell": {
     "count": 3,
-    "timestamp": "2026-11-22T04:28:36.220798"
+    "timestamp": "2026-11-29T05:04:20.105156"
   },
   "qfeatures": {
     "count": 5,
-    "timestamp": "2026-11-22T04:28:37.062605"
+    "timestamp": "2026-11-29T05:04:20.666612"
   },
   "scrattch.bigcat": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:37.772887"
+    "timestamp": "2026-11-29T05:04:21.278195"
   },
   "sarek": {
     "count": 2,
-    "timestamp": "2026-11-22T04:28:38.360377"
+    "timestamp": "2026-11-29T05:04:21.841214"
   },
   "scdblfinder": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:39.667135"
+    "timestamp": "2026-11-29T05:04:23.109087"
   },
   "omicsplayground": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:40.258717"
+    "timestamp": "2026-11-29T05:04:23.666608"
   },
   "pybsaseq": {
     "count": 1,
-    "timestamp": "2026-11-22T04:28:40.853383"
+    "timestamp": "2026-11-29T05:04:24.293021"
   },
   "nextpolish": {
     "count": 4,
-    "timestamp": "2026-11-22T04:28:41.569985"
+    "timestamp": "2026-11-29T05:04:24.848065"
   },
   "hifiasm": {
     "count": 16,
-    "timestamp": "2026-11-22T04:28:42.300036"
+    "timestamp": "2026-11-29T05:04:25.407184"
   },
   "signac": {
     "count": 3,
-    "timestamp": "2026-11-22T04:28:43.023585"
+    "timestamp": "2026-11-29T05:04:25.959806"
   },
   "maaslin2": {
     "count": 9,
-    "timestamp": "2026-11-22T04:28:44.331075"
+    "timestamp": "2026-11-29T05:04:27.194683"
   },
   "aerosandbox": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:44.912682"
+    "timestamp": "2026-11-29T05:04:27.752800"
   },
   "stim": {
     "count": 10,
-    "timestamp": "2026-11-22T04:28:45.510971"
+    "timestamp": "2026-11-29T05:04:28.376386"
   },
   "scatac-pro": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:46.240305"
+    "timestamp": "2026-11-29T05:04:28.933855"
   },
   "allcools": {
     "count": 1,
-    "timestamp": "2026-11-22T04:28:46.826454"
+    "timestamp": "2026-11-29T05:04:29.501984"
   },
   "varfish-server": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:48.037731"
+    "timestamp": "2026-11-29T05:04:30.611866"
   },
   "snps": {
-    "count": 5926,
-    "timestamp": "2026-11-22T04:28:48.761909"
+    "count": 5937,
+    "timestamp": "2026-11-29T05:04:31.180802"
   },
   "easymetagenome": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:50.243742"
+    "timestamp": "2026-11-29T05:04:32.284511"
   },
   "platon": {
     "count": 3,
-    "timestamp": "2026-11-22T04:28:50.959889"
+    "timestamp": "2026-11-29T05:04:32.950879"
   },
   "rnalysis": {
     "count": 1,
-    "timestamp": "2026-11-22T04:28:51.553470"
+    "timestamp": "2026-11-29T05:04:33.507069"
   },
   "rnadeseq": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:52.140156"
+    "timestamp": "2026-11-29T05:04:34.127615"
   },
   "rpvg": {
     "count": 1,
-    "timestamp": "2026-11-22T04:28:52.850050"
+    "timestamp": "2026-11-29T05:04:34.679815"
   },
   "scgeatoolbox": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:54.188597"
+    "timestamp": "2026-11-29T05:04:35.230276"
   },
   "umapx": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:54.775373"
+    "timestamp": "2026-11-29T05:04:35.804050"
   },
   "dynamo-release": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:55.407653"
+    "timestamp": "2026-11-29T05:04:36.367015"
   },
   "datacomets": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:56.134492"
+    "timestamp": "2026-11-29T05:04:36.915648"
   },
   "seq2science": {
     "count": 1,
-    "timestamp": "2026-11-22T04:28:56.725674"
+    "timestamp": "2026-11-29T05:04:37.543517"
   },
   "varca": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:58.021188"
+    "timestamp": "2026-11-29T05:04:38.664455"
   },
   "mpgap": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:59.194386"
+    "timestamp": "2026-11-29T05:04:39.843401"
   },
   "scarches": {
     "count": 1,
-    "timestamp": "2026-11-22T04:28:59.787226"
+    "timestamp": "2026-11-29T05:04:40.461812"
   },
   "openchrom": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:00.394718"
+    "timestamp": "2026-11-29T05:04:41.012147"
   },
   "metaboverse": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:00.979637"
+    "timestamp": "2026-11-29T05:04:41.562981"
   },
   "metapi": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:01.706540"
+    "timestamp": "2026-11-29T05:04:42.115034"
   },
   "cellxgene-gateway": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:02.879298"
+    "timestamp": "2026-11-29T05:04:43.263560"
   },
   "tidybulk": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:03.482192"
+    "timestamp": "2026-11-29T05:04:43.826522"
   },
   "tobias": {
     "count": 3,
-    "timestamp": "2026-11-22T04:29:05.542371"
+    "timestamp": "2026-11-29T05:04:45.603177"
   },
   "tiledb-vcf": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:06.269843"
+    "timestamp": "2026-11-29T05:04:46.194706"
   },
   "trust4": {
     "count": 2,
-    "timestamp": "2026-11-22T04:29:07.165242"
+    "timestamp": "2026-11-29T05:04:46.768910"
   },
   "biowasm": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:07.758370"
+    "timestamp": "2026-11-29T05:04:47.381587"
   },
   "rasusa": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:09.059374"
+    "timestamp": "2026-11-29T05:04:48.533774"
   },
   "lightdock": {
     "count": 6,
-    "timestamp": "2026-11-22T04:29:09.775377"
+    "timestamp": "2026-11-29T05:04:49.108486"
   },
   "rnaflow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:10.359389"
+    "timestamp": "2026-11-29T05:04:49.669932"
   },
   "snakemake": {
-    "count": 115,
-    "timestamp": "2026-11-22T04:29:10.958803"
+    "count": 117,
+    "timestamp": "2026-11-29T05:04:50.236552"
   },
   "cirrocumulus": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:11.547896"
+    "timestamp": "2026-11-29T05:04:50.862242"
   },
   "drop": {
-    "count": 450,
-    "timestamp": "2026-11-22T04:29:12.284015"
+    "count": 452,
+    "timestamp": "2026-11-29T05:04:51.422526"
   },
   "kb_python": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:12.869824"
+    "timestamp": "2026-11-29T05:04:51.988016"
   },
   "microbiomemarker": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:14.170996"
+    "timestamp": "2026-11-29T05:04:53.178122"
   },
   "archr": {
     "count": 2,
-    "timestamp": "2026-11-22T04:29:14.765038"
+    "timestamp": "2026-11-29T05:04:53.738523"
   },
   "chromap": {
     "count": 2,
-    "timestamp": "2026-11-22T04:29:15.359373"
+    "timestamp": "2026-11-29T05:04:54.296972"
   },
   "dysgu": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:15.952942"
+    "timestamp": "2026-11-29T05:04:54.859899"
   },
   "olinkrpackage": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:17.413301"
+    "timestamp": "2026-11-29T05:04:55.971870"
   },
   "scp": {
-    "count": 128,
-    "timestamp": "2026-11-22T04:29:18.137005"
+    "count": 130,
+    "timestamp": "2026-11-29T05:04:56.594423"
   },
   "diaproteomics": {
     "count": 3,
-    "timestamp": "2026-11-22T04:29:19.309746"
+    "timestamp": "2026-11-29T05:04:57.774143"
   },
   "ms-mint": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:20.032489"
+    "timestamp": "2026-11-29T05:04:58.424772"
   },
   "cnapy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:20.749897"
+    "timestamp": "2026-11-29T05:04:59.125851"
   },
   "iq": {
     "count": 123,
-    "timestamp": "2026-11-22T04:29:21.353060"
+    "timestamp": "2026-11-29T05:04:59.684258"
   },
   "autometa": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:22.116900"
+    "timestamp": "2026-11-29T05:05:00.258073"
   },
   "mzmine": {
     "count": 89,
-    "timestamp": "2026-11-22T04:29:22.717881"
+    "timestamp": "2026-11-29T05:05:00.832885"
   },
   "nanovar": {
     "count": 2,
-    "timestamp": "2026-11-22T04:29:23.316265"
+    "timestamp": "2026-11-29T05:05:01.456725"
   },
   "covtobed": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:26.610426"
+    "timestamp": "2026-11-29T05:05:04.276297"
   },
   "metawibele": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:27.914977"
+    "timestamp": "2026-11-29T05:05:05.476318"
   },
   "genozip": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:28.506452"
+    "timestamp": "2026-11-29T05:05:06.022864"
   },
   "tweedieverse": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:29.094474"
+    "timestamp": "2026-11-29T05:05:06.663756"
   },
   "phylophlan": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:32.440047"
+    "timestamp": "2026-11-29T05:05:10.070914"
   },
   "bakta": {
     "count": 9,
-    "timestamp": "2026-11-22T04:29:33.160858"
+    "timestamp": "2026-11-29T05:05:10.622909"
   },
   "dna-seq-varlociraptor": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:34.470955"
+    "timestamp": "2026-11-29T05:05:11.809793"
   },
   "woltka": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:35.060191"
+    "timestamp": "2026-11-29T05:05:12.917178"
   },
   "spotlight": {
     "count": 151,
-    "timestamp": "2026-11-22T04:29:35.785530"
+    "timestamp": "2026-11-29T05:05:13.478607"
   },
   "report": {
-    "count": 14932,
-    "timestamp": "2026-11-22T04:29:37.689726"
+    "count": 14947,
+    "timestamp": "2026-11-29T05:05:15.223319"
   },
   "spacexr": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:38.893136"
+    "timestamp": "2026-11-29T05:05:16.418003"
   },
   "bambu": {
     "count": 2,
-    "timestamp": "2026-11-22T04:29:39.491427"
+    "timestamp": "2026-11-29T05:05:17.000390"
   },
   "ngspeciesid": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:40.206429"
+    "timestamp": "2026-11-29T05:05:17.551318"
   },
   "hapo-g": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:41.656143"
+    "timestamp": "2026-11-29T05:05:18.676100"
   },
   "volcano3d": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:42.260787"
+    "timestamp": "2026-11-29T05:05:19.454153"
   },
   "mustache": {
     "count": 3,
-    "timestamp": "2026-11-22T04:29:42.981745"
+    "timestamp": "2026-11-29T05:05:20.001651"
   },
   "metaphlan": {
     "count": 4,
-    "timestamp": "2026-11-22T04:29:43.571980"
+    "timestamp": "2026-11-29T05:05:20.559785"
   },
   "gor": {
     "count": 6,
-    "timestamp": "2026-11-22T04:29:44.340296"
+    "timestamp": "2026-11-29T05:05:21.113970"
   },
   "molmass": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:44.925340"
+    "timestamp": "2026-11-29T05:05:21.739391"
   },
   "schist": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:45.647600"
+    "timestamp": "2026-11-29T05:05:22.295065"
   },
   "pyteomics": {
     "count": 2,
-    "timestamp": "2026-11-22T04:29:47.805744"
+    "timestamp": "2026-11-29T05:05:24.066175"
   },
   "amplicon_sorter": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:48.523604"
+    "timestamp": "2026-11-29T05:05:24.693700"
   },
   "svdss": {
     "count": 2,
-    "timestamp": "2026-11-22T04:29:49.721003"
+    "timestamp": "2026-11-29T05:05:25.966327"
   },
   "cellrank": {
     "count": 4,
-    "timestamp": "2026-11-22T04:29:50.306856"
+    "timestamp": "2026-11-29T05:05:26.522307"
   },
   "cosmosr": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:50.906985"
+    "timestamp": "2026-11-29T05:05:27.080911"
   },
   "jigv": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:51.624219"
+    "timestamp": "2026-11-29T05:05:27.641961"
   },
   "seurat.utils": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:52.816965"
+    "timestamp": "2026-11-29T05:05:28.746658"
   },
   "metaboprep": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:53.405230"
+    "timestamp": "2026-11-29T05:05:29.297041"
   },
   "seacells": {
     "count": 2,
-    "timestamp": "2026-11-22T04:29:53.984853"
+    "timestamp": "2026-11-29T05:05:29.864877"
   },
   "scmiko": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:54.573727"
+    "timestamp": "2026-11-29T05:05:30.426048"
   },
   "glimmav2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:55.286919"
+    "timestamp": "2026-11-29T05:05:30.981375"
   },
   "metaboigniter": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:55.874193"
+    "timestamp": "2026-11-29T05:05:31.546194"
   },
   "viralrecon": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:56.640232"
+    "timestamp": "2026-11-29T05:05:32.102812"
   },
   "sdrf-pipelines": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:57.219563"
+    "timestamp": "2026-11-29T05:05:32.655351"
   },
   "bento-tools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:57.803882"
+    "timestamp": "2026-11-29T05:05:33.214625"
   },
   "kneaddata": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:58.575724"
+    "timestamp": "2026-11-29T05:05:33.789165"
   },
   "ilus": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:59.292826"
+    "timestamp": "2026-11-29T05:05:34.347188"
   },
   "isoquant": {
     "count": 7,
-    "timestamp": "2026-11-22T04:29:59.883921"
+    "timestamp": "2026-11-29T05:05:34.913126"
   },
   "liqa": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:01.833970"
+    "timestamp": "2026-11-29T05:05:36.650584"
   },
   "snparcher": {
     "count": 2,
-    "timestamp": "2026-11-22T04:30:02.578673"
+    "timestamp": "2026-11-29T05:05:37.220814"
   },
   "pyrodigal": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:03.161287"
+    "timestamp": "2026-11-29T05:05:37.843365"
   },
   "astir": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:03.748985"
+    "timestamp": "2026-11-29T05:05:38.396219"
   },
   "grenepipe": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:04.341744"
+    "timestamp": "2026-11-29T05:05:38.982726"
   },
   "cellxgene_vip": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:04.930414"
+    "timestamp": "2026-11-29T05:05:39.540068"
   },
   "teaching": {
-    "count": 442,
-    "timestamp": "2026-11-22T04:30:05.660236"
+    "count": 444,
+    "timestamp": "2026-11-29T05:05:40.180624"
   },
   "scarf": {
     "count": 4,
-    "timestamp": "2026-11-22T04:30:06.381082"
+    "timestamp": "2026-11-29T05:05:40.732739"
   },
   "cell2location": {
     "count": 10,
-    "timestamp": "2026-11-22T04:30:06.968607"
+    "timestamp": "2026-11-29T05:05:41.299611"
   },
   "lotus2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:07.695928"
+    "timestamp": "2026-11-29T05:05:41.890335"
   },
   "spec2vec": {
     "count": 4,
-    "timestamp": "2026-11-22T04:30:08.423600"
+    "timestamp": "2026-11-29T05:05:42.442671"
   },
   "msdap": {
     "count": 5,
-    "timestamp": "2026-11-22T04:30:09.165781"
+    "timestamp": "2026-11-29T05:05:43.016273"
   },
   "dataharmonizer": {
     "count": 2,
-    "timestamp": "2026-11-22T04:30:10.540944"
+    "timestamp": "2026-11-29T05:05:44.132259"
   },
   "corems": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:11.132880"
+    "timestamp": "2026-11-29T05:05:44.757561"
   },
   "matchms": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:11.714024"
+    "timestamp": "2026-11-29T05:05:45.368004"
   },
   "rapids-single-cell-examples": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:12.304100"
+    "timestamp": "2026-11-29T05:05:45.919783"
   },
   "escape": {
     "count": 926,
-    "timestamp": "2026-11-22T04:30:14.800222"
+    "timestamp": "2026-11-29T05:05:48.308588"
   },
   "osta": {
     "count": 3,
-    "timestamp": "2026-11-22T04:30:15.386947"
+    "timestamp": "2026-11-29T05:05:48.934789"
   },
   "bamt": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:15.976581"
+    "timestamp": "2026-11-29T05:05:49.492091"
   },
   "umap-java": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:16.563044"
+    "timestamp": "2026-11-29T05:05:50.058298"
   },
   "scrna_seurat_pipeline": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:18.469472"
+    "timestamp": "2026-11-29T05:05:51.749672"
   },
   "drompaplus": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:19.643650"
+    "timestamp": "2026-11-29T05:05:52.868777"
   },
   "openproblems": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:21.191220"
+    "timestamp": "2026-11-29T05:05:54.187101"
   },
   "pypls": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:21.792023"
+    "timestamp": "2026-11-29T05:05:54.738523"
   },
   "t2t-polish": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:23.104486"
+    "timestamp": "2026-11-29T05:05:55.863068"
   },
   "protti": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:24.554504"
+    "timestamp": "2026-11-29T05:05:57.025685"
   },
   "pangraph": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:25.274303"
+    "timestamp": "2026-11-29T05:05:57.586765"
   },
   "vembrane": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:25.862799"
+    "timestamp": "2026-11-29T05:05:58.154372"
   },
   "whatshap": {
     "count": 2,
-    "timestamp": "2026-11-22T04:30:27.243185"
+    "timestamp": "2026-11-29T05:05:59.272780"
   },
   "vimms": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:27.848023"
+    "timestamp": "2026-11-29T05:05:59.888726"
   },
   "svanna": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:28.650354"
+    "timestamp": "2026-11-29T05:06:00.464221"
   },
   "alevin-fry": {
     "count": 4,
-    "timestamp": "2026-11-22T04:30:29.305946"
+    "timestamp": "2026-11-29T05:06:01.019512"
   },
   "voyager": {
     "count": 2,
-    "timestamp": "2026-11-22T04:30:30.025436"
+    "timestamp": "2026-11-29T05:06:01.573029"
   },
   "ancientmetagenomedir": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:30.629873"
+    "timestamp": "2026-11-29T05:06:02.140405"
   },
   "rnanorm": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:31.928717"
+    "timestamp": "2026-11-29T05:06:03.249003"
   },
   "ancombc": {
     "count": 3,
-    "timestamp": "2026-11-22T04:30:33.186933"
+    "timestamp": "2026-11-29T05:06:04.371506"
   },
   "hdwgcna": {
-    "count": 60,
-    "timestamp": "2026-11-22T04:30:33.910349"
+    "count": 62,
+    "timestamp": "2026-11-29T05:06:04.929498"
   },
   "rhermes": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:34.510689"
+    "timestamp": "2026-11-29T05:06:05.568997"
   },
   "rmap": {
     "count": 8,
-    "timestamp": "2026-11-22T04:30:35.226744"
+    "timestamp": "2026-11-29T05:06:06.133149"
   },
   "squidpy": {
     "count": 4,
-    "timestamp": "2026-11-22T04:30:35.947931"
+    "timestamp": "2026-11-29T05:06:06.696559"
   },
   "tangram": {
     "count": 5,
-    "timestamp": "2026-11-22T04:30:36.532404"
+    "timestamp": "2026-11-29T05:06:07.261942"
   },
   "rawrr": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:37.860795"
+    "timestamp": "2026-11-29T05:06:08.374632"
   },
   "phaseddiploidgenomeassemblypipeline": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:38.444276"
+    "timestamp": "2026-11-29T05:06:08.951190"
   },
   "proforma": {
     "count": 6,
-    "timestamp": "2026-11-22T04:30:39.036136"
+    "timestamp": "2026-11-29T05:06:09.547788"
   },
   "isonform": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:39.633501"
+    "timestamp": "2026-11-29T05:06:10.117080"
   },
   "somadataio": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:40.238300"
+    "timestamp": "2026-11-29T05:06:10.758838"
   },
   "cut-runtools-2.0": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:40.976727"
+    "timestamp": "2026-11-29T05:06:11.337981"
   },
   "cuttag-pipeline": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:44.051774"
+    "timestamp": "2026-11-29T05:06:14.167198"
   },
   "scutrquant": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:44.638413"
+    "timestamp": "2026-11-29T05:06:14.729352"
   },
   "mia": {
-    "count": 97,
-    "timestamp": "2026-11-22T04:30:46.788587"
+    "count": 98,
+    "timestamp": "2026-11-29T05:06:16.403516"
   },
   "alphamap": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:49.695559"
+    "timestamp": "2026-11-29T05:06:18.948504"
   },
   "stdeconvolve": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:50.883684"
+    "timestamp": "2026-11-29T05:06:20.138567"
   },
   "faster": {
-    "count": 2761,
-    "timestamp": "2026-11-22T04:30:51.494517"
+    "count": 2763,
+    "timestamp": "2026-11-29T05:06:20.704753"
   },
   "oma": {
     "count": 33,
-    "timestamp": "2026-11-22T04:30:52.084438"
+    "timestamp": "2026-11-29T05:06:21.293335"
   },
   "sansa": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:52.680541"
+    "timestamp": "2026-11-29T05:06:21.886652"
   },
   "bitfam": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:53.338313"
+    "timestamp": "2026-11-29T05:06:22.437844"
   },
   "alphatims": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:53.931560"
+    "timestamp": "2026-11-29T05:06:22.997817"
   },
   "rams": {
     "count": 50,
-    "timestamp": "2026-11-22T04:30:55.865911"
+    "timestamp": "2026-11-29T05:06:24.777956"
   },
   "spatialdlpfc": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:56.578259"
+    "timestamp": "2026-11-29T05:06:25.350686"
   },
   "clipseq": {
-    "count": 63,
-    "timestamp": "2026-11-22T04:30:57.300235"
+    "count": 64,
+    "timestamp": "2026-11-29T05:06:25.939751"
   },
   "nanome": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:58.019869"
+    "timestamp": "2026-11-29T05:06:26.494804"
   },
   "m2aia": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:58.731640"
+    "timestamp": "2026-11-29T05:06:27.042244"
   },
   "seqfu2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:59.323499"
+    "timestamp": "2026-11-29T05:06:27.614992"
   },
   "pcaone": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:59.912562"
+    "timestamp": "2026-11-29T05:06:28.175966"
   },
   "pisces": {
     "count": 19,
-    "timestamp": "2026-11-22T04:25:31.641891"
+    "timestamp": "2026-11-29T05:01:38.126060"
   },
   "paste": {
     "count": 87,
-    "timestamp": "2026-11-22T04:31:00.635629"
+    "timestamp": "2026-11-29T05:06:28.741863"
   },
   "pciseq": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:03.398183"
+    "timestamp": "2026-11-29T05:06:31.111918"
   },
   "falcon": {
     "count": 35,
-    "timestamp": "2026-11-22T04:31:04.610559"
+    "timestamp": "2026-11-29T05:06:32.223282"
   },
   "dali": {
-    "count": 45,
-    "timestamp": "2026-11-22T04:31:06.060769"
+    "count": 46,
+    "timestamp": "2026-11-29T05:06:33.383245"
   },
   "cutandrun": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:07.240057"
+    "timestamp": "2026-11-29T05:06:34.571325"
   },
   "uncovar": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:07.829448"
+    "timestamp": "2026-11-29T05:06:35.155365"
   },
   "gatk-snp-calling": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:08.421272"
+    "timestamp": "2026-11-29T05:06:35.712959"
   },
   "struo2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:09.142744"
+    "timestamp": "2026-11-29T05:06:36.268733"
   },
   "biser": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:09.861947"
+    "timestamp": "2026-11-29T05:06:36.822187"
   },
   "bamtocov": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:10.450650"
+    "timestamp": "2026-11-29T05:06:37.386449"
   },
   "ezaai": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:11.058265"
+    "timestamp": "2026-11-29T05:06:37.937475"
   },
   "circrna": {
-    "count": 754,
-    "timestamp": "2026-11-22T04:31:11.652694"
+    "count": 755,
+    "timestamp": "2026-11-29T05:06:38.502227"
   },
   "genotools": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:12.374895"
+    "timestamp": "2026-11-29T05:06:39.183943"
   },
   "multinichenetr": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:12.976734"
+    "timestamp": "2026-11-29T05:06:39.730325"
   },
   "spateo-release": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:14.202498"
+    "timestamp": "2026-11-29T05:06:40.859974"
   },
   "maplet": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:15.558597"
+    "timestamp": "2026-11-29T05:06:41.975249"
   },
   "alternative-splicing-tools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:16.148258"
+    "timestamp": "2026-11-29T05:06:42.547632"
   },
   "spapros": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:16.742930"
+    "timestamp": "2026-11-29T05:06:43.168165"
   },
   "wf-bacterial-genomes": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:17.328910"
+    "timestamp": "2026-11-29T05:06:43.737387"
   },
   "sceptre": {
     "count": 3,
-    "timestamp": "2026-11-22T04:31:18.234956"
+    "timestamp": "2026-11-29T05:06:44.286644"
   },
   "stereopy": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:18.824314"
+    "timestamp": "2026-11-29T05:06:44.862202"
   },
   "basalt": {
     "count": 5,
-    "timestamp": "2026-11-22T04:31:19.543930"
+    "timestamp": "2026-11-29T05:06:45.433415"
   },
   "cobra": {
     "count": 145,
-    "timestamp": "2026-11-22T04:31:20.730831"
+    "timestamp": "2026-11-29T05:06:46.535458"
   },
   "spata2": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:21.481229"
+    "timestamp": "2026-11-29T05:06:47.157532"
   },
   "pmultiqc": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:22.201822"
+    "timestamp": "2026-11-29T05:06:47.714929"
   },
   "atacseq_pipeline": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:23.632674"
+    "timestamp": "2026-11-29T05:06:48.839843"
   },
   "omicverse": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:24.976485"
+    "timestamp": "2026-11-29T05:06:50.434671"
   },
   "crisprme": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:27.932323"
+    "timestamp": "2026-11-29T05:06:52.947454"
   },
   "clair3": {
     "count": 8,
-    "timestamp": "2026-11-22T04:31:28.696605"
+    "timestamp": "2026-11-29T05:06:53.573221"
   },
   "dreamlet": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:29.311342"
+    "timestamp": "2026-11-29T05:06:54.133124"
   },
   "nmdc-schema": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:29.932341"
+    "timestamp": "2026-11-29T05:06:54.689120"
   },
   "spotclean": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:31.219671"
+    "timestamp": "2026-11-29T05:06:55.799108"
   },
   "crispr_comparison": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:32.002064"
+    "timestamp": "2026-11-29T05:06:56.344969"
   },
   "package-mopepgen": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:32.726037"
+    "timestamp": "2026-11-29T05:06:56.903083"
   },
   "rapids_singlecell": {
     "count": 0,
@@ -2105,935 +2105,935 @@
   },
   "gnomad_db": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:34.019992"
+    "timestamp": "2026-11-29T05:06:58.031379"
   },
   "rnavar": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:34.619058"
+    "timestamp": "2026-11-29T05:06:58.588123"
   },
   "clonalscope": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:35.366590"
+    "timestamp": "2026-11-29T05:06:59.136509"
   },
   "spatialpca": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:36.086690"
+    "timestamp": "2026-11-29T05:06:59.763025"
   },
   "qcxms": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:37.399416"
+    "timestamp": "2026-11-29T05:07:00.882130"
   },
   "numbat": {
     "count": 2,
-    "timestamp": "2026-11-22T04:31:37.989819"
+    "timestamp": "2026-11-29T05:07:01.515556"
   },
   "parascopy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:39.899081"
+    "timestamp": "2026-11-29T05:07:04.378716"
   },
   "cellphonedb": {
     "count": 9,
-    "timestamp": "2026-11-22T04:31:40.512377"
+    "timestamp": "2026-11-29T05:07:05.245141"
   },
   "enrichment_analysis": {
-    "count": 9392,
-    "timestamp": "2026-11-22T04:31:41.115970"
+    "count": 9420,
+    "timestamp": "2026-11-29T05:07:06.266365"
   },
   "amica": {
     "count": 3,
-    "timestamp": "2026-11-22T04:31:42.291952"
+    "timestamp": "2026-11-29T05:07:07.640117"
   },
   "raredisease": {
     "count": 12,
-    "timestamp": "2026-11-22T04:31:42.894939"
+    "timestamp": "2026-11-29T05:07:08.213014"
   },
   "pertpy": {
     "count": 2,
-    "timestamp": "2026-11-22T04:31:43.484818"
+    "timestamp": "2026-11-29T05:07:08.773488"
   },
   "mzdata": {
     "count": 14,
-    "timestamp": "2026-11-22T04:31:44.084908"
+    "timestamp": "2026-11-29T05:07:09.333651"
   },
   "metaphor": {
-    "count": 60,
-    "timestamp": "2026-11-22T04:31:44.678017"
+    "count": 61,
+    "timestamp": "2026-11-29T05:07:09.889276"
   },
   "haptools": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:45.422695"
+    "timestamp": "2026-11-29T05:07:10.440337"
   },
   "microbiome-etc-podcasts": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:46.740147"
+    "timestamp": "2026-11-29T05:07:11.579694"
   },
   "scenicplus": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:47.489847"
+    "timestamp": "2026-11-29T05:07:12.146082"
   },
   "bpcells": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:50.168527"
+    "timestamp": "2026-11-29T05:07:14.453011"
   },
   "hat": {
     "count": 115,
-    "timestamp": "2026-11-22T04:31:51.496648"
+    "timestamp": "2026-11-29T05:07:15.569241"
   },
   "microbiomeprofiler": {
     "count": 2,
-    "timestamp": "2026-11-22T04:31:52.088104"
+    "timestamp": "2026-11-29T05:07:16.129489"
   },
   "reference_database_creator": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:53.392927"
+    "timestamp": "2026-11-29T05:07:17.312758"
   },
   "asari": {
     "count": 5,
-    "timestamp": "2026-11-22T04:31:53.990064"
+    "timestamp": "2026-11-29T05:07:17.910034"
   },
   "glue": {
     "count": 84,
-    "timestamp": "2026-11-22T04:31:54.723308"
+    "timestamp": "2026-11-29T05:07:18.541848"
   },
   "chromatographr": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:55.304849"
+    "timestamp": "2026-11-29T05:07:19.089608"
   },
   "bamboo-engine": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:58.487745"
+    "timestamp": "2026-11-29T05:07:22.019786"
   },
   "alphadia": {
     "count": 2,
-    "timestamp": "2026-11-22T04:32:00.783124"
+    "timestamp": "2026-11-29T05:07:23.869203"
   },
   "alpharaw": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:01.381039"
+    "timestamp": "2026-11-29T05:07:24.423819"
   },
   "metheor": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:02.002230"
+    "timestamp": "2026-11-29T05:07:25.057633"
   },
   "alphabase": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:02.725241"
+    "timestamp": "2026-11-29T05:07:25.614337"
   },
   "nnsvg": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:03.318053"
+    "timestamp": "2026-11-29T05:07:26.168382"
   },
   "clustermap": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:04.056549"
+    "timestamp": "2026-11-29T05:07:26.722263"
   },
   "sccustomize": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:04.641538"
+    "timestamp": "2026-11-29T05:07:27.269642"
   },
   "vcfbub": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:05.336637"
+    "timestamp": "2026-11-29T05:07:27.898567"
   },
   "fqgrep": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:05.917414"
+    "timestamp": "2026-11-29T05:07:28.450712"
   },
   "mira": {
     "count": 35,
-    "timestamp": "2026-11-22T04:32:07.443794"
+    "timestamp": "2026-11-29T05:07:29.699028"
   },
   "miniquant": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:08.043821"
+    "timestamp": "2026-11-29T05:07:30.256823"
   },
   "quantms": {
     "count": 3,
-    "timestamp": "2026-11-22T04:32:08.761589"
+    "timestamp": "2026-11-29T05:07:30.883127"
   },
   "alphaviz": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:09.343538"
+    "timestamp": "2026-11-29T05:07:31.442675"
   },
   "assembly-annotation-pipeline": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:10.052243"
+    "timestamp": "2026-11-29T05:07:32.106783"
   },
   "circdna": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:10.683066"
+    "timestamp": "2026-11-29T05:07:32.659861"
   },
   "staarpipeline": {
     "count": 2,
-    "timestamp": "2026-11-22T04:32:11.333807"
+    "timestamp": "2026-11-29T05:07:33.209689"
   },
   "decoupler": {
-    "count": 4,
-    "timestamp": "2026-11-22T04:32:12.528787"
+    "count": 5,
+    "timestamp": "2026-11-29T05:07:34.334182"
   },
   "iniquitate": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:13.252813"
+    "timestamp": "2026-11-29T05:07:34.891234"
   },
   "kana": {
     "count": 2,
-    "timestamp": "2026-11-22T04:32:15.336995"
+    "timestamp": "2026-11-29T05:07:36.589832"
   },
   "spatialtranscriptomics": {
     "count": 2,
-    "timestamp": "2026-11-22T04:32:16.063041"
+    "timestamp": "2026-11-29T05:07:37.194263"
   },
   "snapatac2": {
     "count": 2,
-    "timestamp": "2026-11-22T04:32:16.646299"
+    "timestamp": "2026-11-29T05:07:37.756567"
   },
   "funcscan": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:18.090229"
+    "timestamp": "2026-11-29T05:07:38.978773"
   },
   "maw": {
     "count": 7,
-    "timestamp": "2026-11-22T04:32:18.806108"
+    "timestamp": "2026-11-29T05:07:39.619562"
   },
   "genome_tracks": {
     "count": 9,
-    "timestamp": "2026-11-22T04:32:19.687910"
+    "timestamp": "2026-11-29T05:07:40.249267"
   },
   "gfastats": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:20.278243"
+    "timestamp": "2026-11-29T05:07:40.983739"
   },
   "scpubr": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:20.995758"
+    "timestamp": "2026-11-29T05:07:41.607571"
   },
   "guide-counter": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:22.444810"
+    "timestamp": "2026-11-29T05:07:42.802073"
   },
   "taxor": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:24.976019"
+    "timestamp": "2026-11-29T05:07:45.016955"
   },
   "genome_assembly_tools": {
     "count": 5,
-    "timestamp": "2026-11-22T04:32:26.169495"
+    "timestamp": "2026-11-29T05:07:46.196717"
   },
   "lorax": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:27.380959"
+    "timestamp": "2026-11-29T05:07:47.421593"
   },
   "standr": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:27.970501"
+    "timestamp": "2026-11-29T05:07:47.981331"
   },
   "casanovo": {
     "count": 15,
-    "timestamp": "2026-11-22T04:32:28.693134"
+    "timestamp": "2026-11-29T05:07:48.545842"
   },
   "gdan-tmp-models": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:29.994385"
+    "timestamp": "2026-11-29T05:07:49.649576"
   },
   "spatialvi": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:31.333264"
+    "timestamp": "2026-11-29T05:07:50.765835"
   },
   "postre": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:32.641726"
+    "timestamp": "2026-11-29T05:07:51.940324"
   },
   "3dmolms": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:34.689794"
+    "timestamp": "2026-11-29T05:07:53.671756"
   },
   "graffite": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:36.000504"
+    "timestamp": "2026-11-29T05:07:54.794546"
   },
   "scrnaseq_processing_seurat": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:36.799477"
+    "timestamp": "2026-11-29T05:07:55.368182"
   },
   "cytospace": {
     "count": 2,
-    "timestamp": "2026-11-22T04:32:37.417778"
+    "timestamp": "2026-11-29T05:07:55.934663"
   },
   "fava": {
     "count": 10,
-    "timestamp": "2026-11-22T04:32:38.135787"
+    "timestamp": "2026-11-29T05:07:56.489692"
   },
   "shapeit5": {
-    "count": 0,
-    "timestamp": "2026-11-22T04:32:38.870494"
+    "count": 1,
+    "timestamp": "2026-11-29T05:07:57.248385"
   },
   "scrnasequest": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:39.599106"
+    "timestamp": "2026-11-29T05:07:57.798062"
   },
   "splicewiz": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:40.322405"
+    "timestamp": "2026-11-29T05:07:58.354510"
   },
   "vcfdist": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:41.773918"
+    "timestamp": "2026-11-29T05:07:59.458524"
   },
   "supercc": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:43.080737"
+    "timestamp": "2026-11-29T05:08:00.728516"
   },
   "chromconverter": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:43.990696"
+    "timestamp": "2026-11-29T05:08:01.381026"
   },
   "unsupervised_analysis": {
     "count": 82,
-    "timestamp": "2026-11-22T04:32:45.293899"
+    "timestamp": "2026-11-29T05:08:02.503256"
   },
   "mtgrasp": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:46.002650"
+    "timestamp": "2026-11-29T05:08:03.059931"
   },
   "craq": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:46.593239"
+    "timestamp": "2026-11-29T05:08:03.627981"
   },
   "alignoth": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:49.256723"
+    "timestamp": "2026-11-29T05:08:05.848269"
   },
   "phanta": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:49.968975"
+    "timestamp": "2026-11-29T05:08:06.441137"
   },
   "alphapeptstats": {
     "count": 2,
-    "timestamp": "2026-11-22T04:32:50.560345"
+    "timestamp": "2026-11-29T05:08:07.003864"
   },
   "scnanoseq": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:51.166604"
+    "timestamp": "2026-11-29T05:08:07.608395"
   },
   "hgtseq": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:51.750841"
+    "timestamp": "2026-11-29T05:08:08.167682"
   },
   "mixscape_seurat": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:52.339892"
+    "timestamp": "2026-11-29T05:08:08.728521"
   },
   "banksy_py": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:52.929139"
+    "timestamp": "2026-11-29T05:08:09.285422"
   },
   "veba": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:53.645211"
+    "timestamp": "2026-11-29T05:08:09.846343"
   },
   "dea_seurat": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:54.583136"
+    "timestamp": "2026-11-29T05:08:10.470492"
   },
   "genomenote": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:55.198283"
+    "timestamp": "2026-11-29T05:08:11.023899"
   },
   "analysis_guides": {
     "count": 4,
-    "timestamp": "2026-11-22T04:32:56.446988"
+    "timestamp": "2026-11-29T05:08:12.138817"
   },
   "trackplot": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:57.039832"
+    "timestamp": "2026-11-29T05:08:12.703596"
   },
   "spacedeconv": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:58.383125"
+    "timestamp": "2026-11-29T05:08:13.817720"
   },
   "hap-eval": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:59.687820"
+    "timestamp": "2026-11-29T05:08:14.931101"
   },
   "gget": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:00.854054"
+    "timestamp": "2026-11-29T05:08:16.110701"
   },
   "panman": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:01.442231"
+    "timestamp": "2026-11-29T05:08:16.675694"
   },
   "flagger": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:02.031493"
+    "timestamp": "2026-11-29T05:08:17.222539"
   },
   "calder2": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:03.198538"
+    "timestamp": "2026-11-29T05:08:18.350047"
   },
   "mebocost": {
     "count": 2,
-    "timestamp": "2026-11-22T04:33:03.781469"
+    "timestamp": "2026-11-29T05:08:18.927857"
   },
   "directlfq": {
     "count": 3,
-    "timestamp": "2026-11-22T04:33:04.672755"
+    "timestamp": "2026-11-29T05:08:19.491767"
   },
   "structural": {
-    "count": 22212,
-    "timestamp": "2026-11-22T04:33:07.297310"
+    "count": 22284,
+    "timestamp": "2026-11-29T05:08:21.837546"
   },
   "rapid-qc-ms": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:08.606595"
+    "timestamp": "2026-11-29T05:08:23.089679"
   },
   "psm_utils": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:10.780340"
+    "timestamp": "2026-11-29T05:08:24.778463"
   },
   "cphasing": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:11.388520"
+    "timestamp": "2026-11-29T05:08:25.336674"
   },
   "gw": {
-    "count": 47,
-    "timestamp": "2026-11-22T04:33:11.979676"
+    "count": 48,
+    "timestamp": "2026-11-29T05:08:25.922304"
   },
   "sage": {
     "count": 211,
-    "timestamp": "2026-11-22T04:33:15.253822"
+    "timestamp": "2026-11-29T05:08:28.827687"
   },
   "phables": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:15.849970"
+    "timestamp": "2026-11-29T05:08:29.382952"
   },
   "rademu": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:16.560038"
+    "timestamp": "2026-11-29T05:08:29.941644"
   },
   "vcfpp": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:17.884369"
+    "timestamp": "2026-11-29T05:08:31.048134"
   },
   "starfysh": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:18.470897"
+    "timestamp": "2026-11-29T05:08:31.610633"
   },
   "snakemake_umetaflow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:19.059902"
+    "timestamp": "2026-11-29T05:08:32.242042"
   },
   "crisprscore": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:19.778969"
+    "timestamp": "2026-11-29T05:08:32.796337"
   },
   "dea_limma": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:20.508068"
+    "timestamp": "2026-11-29T05:08:33.369013"
   },
   "genet": {
     "count": 126,
-    "timestamp": "2026-11-22T04:33:21.120130"
+    "timestamp": "2026-11-29T05:08:33.933074"
   },
   "napu_wf": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:21.847916"
+    "timestamp": "2026-11-29T05:08:34.510904"
   },
   "rnasplice": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:23.188544"
+    "timestamp": "2026-11-29T05:08:35.725715"
   },
   "severus": {
     "count": 3,
-    "timestamp": "2026-11-22T04:33:23.905397"
+    "timestamp": "2026-11-29T05:08:36.347779"
   },
   "oktoberfest": {
     "count": 5,
-    "timestamp": "2026-11-22T04:33:24.884307"
+    "timestamp": "2026-11-29T05:08:36.898659"
   },
   "north_american_vitis_pangenome": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:25.475544"
+    "timestamp": "2026-11-29T05:08:37.446813"
   },
   "binchicken": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:26.653832"
+    "timestamp": "2026-11-29T05:08:38.568767"
   },
   "irescue": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:27.960559"
+    "timestamp": "2026-11-29T05:08:39.719275"
   },
   "scalpel": {
-    "count": 11,
-    "timestamp": "2026-11-22T04:33:30.096379"
+    "count": 0,
+    "timestamp": "2026-11-29T05:08:41.379602"
   },
   "candycrunch": {
-    "count": 1,
-    "timestamp": "2026-11-22T04:33:31.291498"
+    "count": 0,
+    "timestamp": "2026-11-29T05:08:42.594598"
   },
   "playbook-workflow-builder": {
-    "count": 1,
-    "timestamp": "2026-11-22T04:33:31.892997"
+    "count": 0,
+    "timestamp": "2026-11-29T05:08:43.145124"
   },
   "fbmn-stats": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:32.600051"
+    "timestamp": "2026-11-29T05:08:43.695069"
   },
   "differentialabundance": {
-    "count": 2,
-    "timestamp": "2026-11-22T04:33:33.182679"
+    "count": 0,
+    "timestamp": "2026-11-29T05:08:44.239343"
   },
   "c.origami": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:33.810193"
+    "timestamp": "2026-11-29T05:08:44.792514"
   },
   "dep2": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:34.993898"
+    "timestamp": "2026-11-29T05:08:45.923954"
   },
   "paste2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:35.826233"
+    "timestamp": "2026-11-29T05:08:46.476363"
   },
   "panspace": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:37.123688"
+    "timestamp": "2026-11-29T05:08:47.662090"
   },
   "crawdad": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:37.714483"
+    "timestamp": "2026-11-29T05:08:48.223303"
   },
   "genes2genes": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:38.313987"
+    "timestamp": "2026-11-29T05:08:48.774380"
   },
   "fqtk": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:40.231393"
+    "timestamp": "2026-11-29T05:08:50.531862"
   },
   "ggsc": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:40.951308"
+    "timestamp": "2026-11-29T05:08:51.154515"
   },
   "stq": {
     "count": 2,
-    "timestamp": "2026-11-22T04:33:44.032583"
+    "timestamp": "2026-11-29T05:08:52.881738"
   },
   "quality-control-wgs": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:44.629335"
+    "timestamp": "2026-11-29T05:08:53.448709"
   },
   "pydeseq2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:45.835715"
+    "timestamp": "2026-11-29T05:08:54.633994"
   },
   "mmlong2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:47.187792"
+    "timestamp": "2026-11-29T05:08:55.871581"
   },
   "hybracter": {
     "count": 3,
-    "timestamp": "2026-11-22T04:33:48.355477"
+    "timestamp": "2026-11-29T05:08:57.008700"
   },
   "pctax": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:48.949393"
+    "timestamp": "2026-11-29T05:08:57.568071"
   },
   "savana": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:49.538509"
+    "timestamp": "2026-11-29T05:08:58.127907"
   },
   "best": {
-    "count": 10939,
-    "timestamp": "2026-11-22T04:33:50.263782"
+    "count": 10962,
+    "timestamp": "2026-11-29T05:08:58.752358"
   },
   "ggpicrust2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:51.596075"
+    "timestamp": "2026-11-29T05:08:59.872970"
   },
   "mabs": {
     "count": 145,
-    "timestamp": "2026-11-22T04:33:52.390863"
+    "timestamp": "2026-11-29T05:09:00.432484"
   },
   "fermo": {
     "count": 2,
-    "timestamp": "2026-11-22T04:33:53.231524"
+    "timestamp": "2026-11-29T05:09:00.992719"
   },
   "oncoanalyser": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:53.953716"
+    "timestamp": "2026-11-29T05:09:01.548218"
   },
   "assemblyqc": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:54.561245"
+    "timestamp": "2026-11-29T05:09:02.105586"
   },
   "symphonypy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:55.301754"
+    "timestamp": "2026-11-29T05:09:02.706565"
   },
   "cellscopes.jl": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:56.018542"
+    "timestamp": "2026-11-29T05:09:03.258128"
   },
   "svarp": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:56.603906"
+    "timestamp": "2026-11-29T05:09:03.815664"
   },
   "iris": {
     "count": 92,
-    "timestamp": "2026-11-22T04:33:57.222105"
+    "timestamp": "2026-11-29T05:09:04.378173"
   },
   "nichede": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:57.804686"
+    "timestamp": "2026-11-29T05:09:04.938574"
   },
   "ovrl.py": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:58.393648"
+    "timestamp": "2026-11-29T05:09:05.490321"
   },
   "viralmetagenome": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:59.110115"
+    "timestamp": "2026-11-29T05:09:06.115571"
   },
   "koina": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:59.846528"
+    "timestamp": "2026-11-29T05:09:06.677044"
   },
   "binette": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:00.428680"
+    "timestamp": "2026-11-29T05:09:07.238806"
   },
   "proteobench": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:02.188092"
+    "timestamp": "2026-11-29T05:09:08.969883"
   },
   "chromatinhd": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:02.779028"
+    "timestamp": "2026-11-29T05:09:09.527017"
   },
   "intro-to-peak-analysis": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:03.948647"
+    "timestamp": "2026-11-29T05:09:10.725270"
   },
   "dimspec": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:06.441138"
+    "timestamp": "2026-11-29T05:09:13.038713"
   },
   "oatk": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:08.196904"
+    "timestamp": "2026-11-29T05:09:14.906088"
   },
   "hiphase": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:10.112072"
+    "timestamp": "2026-11-29T05:09:16.641522"
   },
   "omics": {
-    "count": 20107,
-    "timestamp": "2026-11-22T04:34:11.140975"
+    "count": 20247,
+    "timestamp": "2026-11-29T05:09:17.203397"
   },
   "mzcore": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:11.719565"
+    "timestamp": "2026-11-29T05:09:17.756799"
   },
   "spatrack": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:12.306434"
+    "timestamp": "2026-11-29T05:09:18.319612"
   },
   "wakhan": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:12.894789"
+    "timestamp": "2026-11-29T05:09:19.423261"
   },
   "sequali": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:15.687736"
+    "timestamp": "2026-11-29T05:09:21.839141"
   },
   "isoformic": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:16.643036"
+    "timestamp": "2026-11-29T05:09:22.462501"
   },
   "pumatac": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:17.836559"
+    "timestamp": "2026-11-29T05:09:23.591034"
   },
   "quartet": {
     "count": 94,
-    "timestamp": "2026-11-22T04:34:19.762885"
+    "timestamp": "2026-11-29T05:09:25.428132"
   },
   "biobear": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:21.095135"
+    "timestamp": "2026-11-29T05:09:26.570002"
   },
   "scout": {
     "count": 26,
-    "timestamp": "2026-11-22T04:34:21.808153"
+    "timestamp": "2026-11-29T05:09:27.218023"
   },
   "degap": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:22.402839"
+    "timestamp": "2026-11-29T05:09:27.772124"
   },
   "daylily-ephemeral-cluster": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:23.118466"
+    "timestamp": "2026-11-29T05:09:28.331631"
   },
   "sylph": {
     "count": 2,
-    "timestamp": "2026-11-22T04:34:24.439925"
+    "timestamp": "2026-11-29T05:09:29.581237"
   },
   "sccube": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:25.155499"
+    "timestamp": "2026-11-29T05:09:30.133618"
   },
   "bambooai": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:25.768079"
+    "timestamp": "2026-11-29T05:09:30.681784"
   },
   "marker-magu": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:28.394908"
+    "timestamp": "2026-11-29T05:09:33.196298"
   },
   "exon": {
-    "count": 2142,
-    "timestamp": "2026-11-22T04:34:28.988694"
+    "count": 2143,
+    "timestamp": "2026-11-29T05:09:33.744646"
   },
   "pangene": {
     "count": 7,
-    "timestamp": "2026-11-22T04:34:30.757537"
+    "timestamp": "2026-11-29T05:09:35.519424"
   },
   "deepurify": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:31.348485"
+    "timestamp": "2026-11-29T05:09:36.088047"
   },
   "tomicsvis": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:31.931323"
+    "timestamp": "2026-11-29T05:09:36.640517"
   },
   "spilterlize_integrate": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:33.689343"
+    "timestamp": "2026-11-29T05:09:38.325583"
   },
   "proseg": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:34.292113"
+    "timestamp": "2026-11-29T05:09:38.883744"
   },
   "pgpg_finder": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:34.884546"
+    "timestamp": "2026-11-29T05:09:39.438481"
   },
   "aline": {
     "count": 2,
-    "timestamp": "2026-11-22T04:34:35.521613"
+    "timestamp": "2026-11-29T05:09:40.011014"
   },
   "clusterde": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:36.112027"
+    "timestamp": "2026-11-29T05:09:40.558677"
   },
   "spotgf": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:36.843752"
+    "timestamp": "2026-11-29T05:09:41.110564"
   },
   "flowsig": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:37.433866"
+    "timestamp": "2026-11-29T05:09:41.666390"
   },
   "isosceles": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:39.197440"
+    "timestamp": "2026-11-29T05:09:43.413136"
   },
   "varigraph": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:40.514545"
+    "timestamp": "2026-11-29T05:09:44.728188"
   },
   "biosynfoni": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:41.238984"
+    "timestamp": "2026-11-29T05:09:45.361571"
   },
   "immuannot": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:43.260592"
+    "timestamp": "2026-11-29T05:09:47.105838"
   },
   "nclusion.jl": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:43.853639"
+    "timestamp": "2026-11-29T05:09:47.652355"
   },
   "curve_curator": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:44.566397"
+    "timestamp": "2026-11-29T05:09:48.217678"
   },
   "scimilarity": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:45.153190"
+    "timestamp": "2026-11-29T05:09:48.779835"
   },
   "ggvolc": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:45.777384"
+    "timestamp": "2026-11-29T05:09:49.330304"
   },
   "msbuddy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:46.361341"
+    "timestamp": "2026-11-29T05:09:49.922258"
   },
   "instanovo": {
     "count": 4,
-    "timestamp": "2026-11-22T04:34:46.951573"
+    "timestamp": "2026-11-29T05:09:50.491766"
   },
   "louper": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:47.582119"
+    "timestamp": "2026-11-29T05:09:51.125131"
   },
   "annotator": {
-    "count": 89,
-    "timestamp": "2026-11-22T04:34:48.300026"
+    "count": 90,
+    "timestamp": "2026-11-29T05:09:51.677590"
   },
   "bambulab-studio-orca-slicer-presets": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:49.475618"
+    "timestamp": "2026-11-29T05:09:52.795866"
   },
   "hifi-somatic-wdl": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:50.661212"
+    "timestamp": "2026-11-29T05:09:53.919587"
   },
   "olivar": {
     "count": 2,
-    "timestamp": "2026-11-22T04:34:51.381707"
+    "timestamp": "2026-11-29T05:09:54.472315"
   },
   "readsimulator": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:52.100686"
+    "timestamp": "2026-11-29T05:09:55.032109"
   },
   "uce": {
     "count": 43,
-    "timestamp": "2026-11-22T04:34:52.820088"
+    "timestamp": "2026-11-29T05:09:55.602022"
   },
   "minimod": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:54.130318"
+    "timestamp": "2026-11-29T05:09:56.903675"
   },
   "salmon": {
-    "count": 342,
-    "timestamp": "2026-11-22T04:25:00.442080"
+    "count": 345,
+    "timestamp": "2026-11-29T05:01:08.510771"
   },
   "octopusv": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:54.718919"
+    "timestamp": "2026-11-29T05:09:57.462120"
   },
   "fiora": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:56.013579"
+    "timestamp": "2026-11-29T05:09:58.590796"
   },
   "tipp": {
     "count": 3,
-    "timestamp": "2026-11-22T04:34:57.845372"
+    "timestamp": "2026-11-29T05:10:00.351872"
   },
   "detaxizer": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:58.568620"
+    "timestamp": "2026-11-29T05:10:01.032951"
   },
   "calicost": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:00.134875"
+    "timestamp": "2026-11-29T05:10:03.138021"
   },
   "cellchat": {
-    "count": 119,
-    "timestamp": "2026-11-22T04:35:00.754422"
+    "count": 123,
+    "timestamp": "2026-11-29T05:10:04.219147"
   },
   "sccellfie": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:01.942996"
+    "timestamp": "2026-11-29T05:10:05.521746"
   },
   "haphic": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:02.522851"
+    "timestamp": "2026-11-29T05:10:06.163221"
   },
   "nohuman": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:05.408767"
+    "timestamp": "2026-11-29T05:10:08.387851"
   },
   "vaper": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:06.729308"
+    "timestamp": "2026-11-29T05:10:09.507807"
   },
   "spottedpy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:07.315027"
+    "timestamp": "2026-11-29T05:10:10.071840"
   },
   "variantbenchmarking": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:08.512042"
+    "timestamp": "2026-11-29T05:10:11.223960"
   },
   "dnadesign": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:09.429013"
+    "timestamp": "2026-11-29T05:10:11.784209"
   },
   "screenpro2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:10.014900"
+    "timestamp": "2026-11-29T05:10:12.344027"
   },
   "gnnome": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:10.727696"
+    "timestamp": "2026-11-29T05:10:12.898052"
   },
   "deeppolisher": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:12.034811"
+    "timestamp": "2026-11-29T05:10:14.038136"
   },
   "gsmap": {
     "count": 12,
-    "timestamp": "2026-11-22T04:35:13.219698"
+    "timestamp": "2026-11-29T05:10:15.209940"
   },
   "nanovarbench": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:15.188982"
+    "timestamp": "2026-11-29T05:10:16.883834"
   },
   "oncogan": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:15.773906"
+    "timestamp": "2026-11-29T05:10:17.442736"
   },
   "kun-peng": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:18.569847"
+    "timestamp": "2026-11-29T05:10:19.191334"
   },
   "mgm": {
     "count": 7,
-    "timestamp": "2026-11-22T04:35:19.168791"
+    "timestamp": "2026-11-29T05:10:19.808486"
   },
   "piawka": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:24.739508"
+    "timestamp": "2026-11-29T05:10:24.398717"
   },
   "metabot": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:28.074014"
+    "timestamp": "2026-11-29T05:10:27.178262"
   },
   "cutefc": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:29.397398"
+    "timestamp": "2026-11-29T05:10:28.295304"
   },
   "seurat-integrate": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:30.082441"
+    "timestamp": "2026-11-29T05:10:28.853595"
   },
   "sawfish": {
     "count": 2,
-    "timestamp": "2026-11-22T04:35:32.805725"
+    "timestamp": "2026-11-29T05:10:31.158617"
   },
   "rinalmo": {
     "count": 6,
-    "timestamp": "2026-11-22T04:35:34.575430"
+    "timestamp": "2026-11-29T05:10:33.897869"
   },
   "sclens": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:35.160481"
+    "timestamp": "2026-11-29T05:10:34.477207"
   },
   "hest": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:36.345643"
+    "timestamp": "2026-11-29T05:10:35.589624"
   },
   "lemur": {
     "count": 22,
-    "timestamp": "2026-11-22T04:35:37.802601"
+    "timestamp": "2026-11-29T05:10:36.774814"
   },
   "easymultiprofiler": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:39.429876"
+    "timestamp": "2026-11-29T05:10:37.955492"
   },
   "spatialxe": {
     "count": 0,
@@ -3041,255 +3041,255 @@
   },
   "svtopo": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:40.732095"
+    "timestamp": "2026-11-29T05:10:39.143276"
   },
   "cornetto": {
     "count": 2,
-    "timestamp": "2026-11-22T04:35:41.725114"
+    "timestamp": "2026-11-29T05:10:39.696906"
   },
   "novae": {
     "count": 2,
-    "timestamp": "2026-11-22T04:35:43.156778"
+    "timestamp": "2026-11-29T05:10:40.868026"
   },
   "longcalld": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:43.741790"
+    "timestamp": "2026-11-29T05:10:41.416501"
   },
   "perteval": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:44.917227"
+    "timestamp": "2026-11-29T05:10:42.547262"
   },
   "dechat": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:46.097714"
+    "timestamp": "2026-11-29T05:10:43.817468"
   },
   "vcfexpress": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:47.270358"
+    "timestamp": "2026-11-29T05:10:44.956243"
   },
   "pyopenms_viz": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:47.977833"
+    "timestamp": "2026-11-29T05:10:45.511538"
   },
   "mintflow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:50.618035"
+    "timestamp": "2026-11-29T05:10:47.855212"
   },
   "helical": {
     "count": 729,
-    "timestamp": "2026-11-22T04:35:51.217595"
+    "timestamp": "2026-11-29T05:10:48.424104"
   },
   "starcat": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:52.562152"
+    "timestamp": "2026-11-29T05:10:49.624423"
   },
   "specimmune": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:57.413375"
+    "timestamp": "2026-11-29T05:10:54.246063"
   },
   "conan-fgw": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:59.181865"
+    "timestamp": "2026-11-29T05:10:56.120610"
   },
   "pytximport": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:01.587324"
+    "timestamp": "2026-11-29T05:10:57.901882"
   },
   "fdrbench": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:02.778818"
+    "timestamp": "2026-11-29T05:10:59.108080"
   },
   "msiflow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:04.099770"
+    "timestamp": "2026-11-29T05:11:00.224350"
   },
   "cellwhisperer": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:04.814663"
+    "timestamp": "2026-11-29T05:11:00.783598"
   },
   "enformer_fine_tuning": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:08.538611"
+    "timestamp": "2026-11-29T05:11:04.317936"
   },
   "loki": {
     "count": 9,
-    "timestamp": "2026-11-22T04:36:10.337435"
+    "timestamp": "2026-11-29T05:11:05.998982"
   },
   "qust": {
     "count": 7,
-    "timestamp": "2026-11-22T04:36:11.063686"
+    "timestamp": "2026-11-29T05:11:06.560970"
   },
   "iscale": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:12.248869"
+    "timestamp": "2026-11-29T05:11:07.783391"
   },
   "fastcnv": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:12.843829"
+    "timestamp": "2026-11-29T05:11:08.402047"
   },
   "spadit": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:14.183047"
+    "timestamp": "2026-11-29T05:11:09.679808"
   },
   "needlr": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:19.013983"
+    "timestamp": "2026-11-29T05:11:14.356572"
   },
   "scplotter": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:20.775057"
+    "timestamp": "2026-11-29T05:11:16.208479"
   },
   "cassia": {
     "count": 26,
-    "timestamp": "2026-11-22T04:36:23.251043"
+    "timestamp": "2026-11-29T05:11:18.511763"
   },
   "deepspot": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:23.835831"
+    "timestamp": "2026-11-29T05:11:19.073822"
   },
   "filterx": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:24.415099"
+    "timestamp": "2026-11-29T05:11:19.716800"
   },
   "spatial_transcriptomics_tools": {
     "count": 3,
-    "timestamp": "2026-11-22T04:36:25.392706"
+    "timestamp": "2026-11-29T05:11:20.271897"
   },
   "grepq": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:30.371759"
+    "timestamp": "2026-11-29T05:11:24.800362"
   },
   "svgap": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:31.083142"
+    "timestamp": "2026-11-29T05:11:25.351318"
   },
   "pmat2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:37.897618"
+    "timestamp": "2026-11-29T05:11:31.798618"
   },
   "hicfoundation": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:40.500065"
+    "timestamp": "2026-11-29T05:11:34.177658"
   },
   "pan_te": {
     "count": 2,
-    "timestamp": "2026-11-22T04:36:48.531015"
+    "timestamp": "2026-11-29T05:11:40.916349"
   },
   "split": {
-    "count": 1099,
-    "timestamp": "2026-11-22T04:36:53.238625"
+    "count": 1105,
+    "timestamp": "2026-11-29T05:11:44.983026"
   },
   "hitsv": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:54.424920"
+    "timestamp": "2026-11-29T05:11:46.106811"
   },
   "wild-rice-pangenome-project": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:55.594933"
+    "timestamp": "2026-11-29T05:11:47.280764"
   },
   "panmask": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:58.047390"
+    "timestamp": "2026-11-29T05:11:49.499356"
   },
   "synthetic-manipulation-motion-generation": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:58.762091"
+    "timestamp": "2026-11-29T05:11:50.111168"
   },
   "irma": {
     "count": 16,
-    "timestamp": "2026-11-22T04:36:59.358558"
+    "timestamp": "2026-11-29T05:11:50.678552"
   },
   "ecofolddb": {
     "count": 1,
-    "timestamp": "2026-11-22T04:37:02.110077"
+    "timestamp": "2026-11-29T05:11:53.115168"
   },
   "fetch_ngs": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:05.214711"
+    "timestamp": "2026-11-29T05:11:56.141239"
   },
   "biocoin": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:09.393062"
+    "timestamp": "2026-11-29T05:11:59.538065"
   },
   "spatialagent": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:11.903358"
+    "timestamp": "2026-11-29T05:12:01.763231"
   },
   "stagent": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:14.605984"
+    "timestamp": "2026-11-29T05:12:04.015787"
   },
   "shinycell2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:16.045263"
+    "timestamp": "2026-11-29T05:12:05.138532"
   },
   "scrna-seq-guide": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:16.634394"
+    "timestamp": "2026-11-29T05:12:05.762091"
   },
   "dia-bert": {
     "count": 1,
-    "timestamp": "2026-11-22T04:37:17.230202"
+    "timestamp": "2026-11-29T05:12:06.314407"
   },
   "stpath": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:18.987840"
+    "timestamp": "2026-11-29T05:12:08.053747"
   },
   "driverse": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:19.576013"
+    "timestamp": "2026-11-29T05:12:08.616522"
   },
   "cytetype": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:20.887695"
+    "timestamp": "2026-11-29T05:12:10.567814"
   },
   "stflow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:21.487885"
+    "timestamp": "2026-11-29T05:12:11.412633"
   },
   "miphei-vit": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:22.922983"
+    "timestamp": "2026-11-29T05:12:12.521074"
   },
   "pdex": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:23.636347"
+    "timestamp": "2026-11-29T05:12:13.095108"
   },
   "scop": {
     "count": 245,
-    "timestamp": "2026-11-22T04:37:26.710284"
+    "timestamp": "2026-11-29T05:12:15.888025"
   },
   "stofm": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:27.297284"
+    "timestamp": "2026-11-29T05:12:16.441353"
   },
   "thor": {
     "count": 4,
-    "timestamp": "2026-11-22T04:37:32.923763"
+    "timestamp": "2026-11-29T05:12:21.584766"
   },
   "signature": {
-    "count": 8256,
-    "timestamp": "2026-11-22T04:37:34.150608"
+    "count": 8286,
+    "timestamp": "2026-11-29T05:12:22.706583"
   },
   "themissingsemester": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:35.461328"
+    "timestamp": "2026-11-29T05:12:24.088352"
   },
   "vcf-reformatter": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:36.047760"
+    "timestamp": "2026-11-29T05:12:24.644042"
   },
   "chromnitron": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:40.136959"
+    "timestamp": "2026-11-29T05:12:28.452705"
   },
   "bbtools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:40.860281"
+    "timestamp": "2026-11-29T05:12:29.008824"
   },
   "cytetyper": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:42.627055"
+    "timestamp": "2026-11-29T05:12:30.675202"
   },
   "claude-scientific-skills": {
     "count": 0,
@@ -3297,543 +3297,543 @@
   },
   "savont": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:53.581348"
+    "timestamp": "2026-11-29T05:12:40.462557"
   },
   "revise": {
     "count": 77,
-    "timestamp": "2026-11-22T04:37:54.307301"
+    "timestamp": "2026-11-29T05:12:41.031548"
   },
   "scope-st": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:56.302681"
+    "timestamp": "2026-11-29T05:12:43.275905"
   },
   "scrna_seq_analysis": {
     "count": 188,
-    "timestamp": "2026-11-22T04:37:57.613621"
+    "timestamp": "2026-11-29T05:12:44.479045"
   },
   "helicase": {
     "count": 393,
-    "timestamp": "2026-11-22T04:38:00.890228"
+    "timestamp": "2026-11-29T05:12:47.323664"
   },
   "multi-omics": {
-    "count": 11492,
-    "timestamp": "2026-11-22T04:38:01.611435"
+    "count": 11621,
+    "timestamp": "2026-11-29T05:12:47.955042"
   },
   "edgepython": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:07.012339"
+    "timestamp": "2026-11-29T05:12:52.531198"
   },
   "igv": {
     "count": 54,
-    "timestamp": "2026-11-22T04:24:00.575286"
+    "timestamp": "2026-11-29T05:00:09.676925"
   },
   "fastqp": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:17.522334"
+    "timestamp": "2026-11-29T05:00:25.898202"
   },
   "qiita": {
     "count": 2,
-    "timestamp": "2026-11-22T04:24:18.236092"
+    "timestamp": "2026-11-29T05:00:26.459602"
   },
   "seqminer": {
     "count": 2,
-    "timestamp": "2026-11-22T04:24:19.697039"
+    "timestamp": "2026-11-29T05:00:27.599984"
   },
   "rust-bio": {
     "count": 2,
-    "timestamp": "2026-11-22T04:24:52.649733"
+    "timestamp": "2026-11-29T05:01:02.513420"
   },
   "cadra": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:27.944458"
+    "timestamp": "2026-11-29T05:01:34.745150"
   },
   "protwis": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:33.571760"
+    "timestamp": "2026-11-29T05:01:39.799318"
   },
   "gpcrdb_data": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:34.156306"
+    "timestamp": "2026-11-29T05:01:40.394753"
   },
   "gaas": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:41.009893"
+    "timestamp": "2026-11-29T05:01:47.420464"
   },
   "omicspls": {
     "count": 1,
-    "timestamp": "2026-11-22T04:26:11.904151"
+    "timestamp": "2026-11-29T05:02:13.178679"
   },
   "jetpack": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:23.452202"
+    "timestamp": "2026-11-29T05:02:22.823295"
   },
   "asap": {
     "count": 35,
-    "timestamp": "2026-11-22T04:26:27.599320"
+    "timestamp": "2026-11-29T05:02:26.342262"
   },
   "starfish": {
     "count": 39,
-    "timestamp": "2026-11-22T04:26:35.150306"
+    "timestamp": "2026-11-29T05:02:32.743050"
   },
   "mofa2": {
     "count": 6,
-    "timestamp": "2026-11-22T04:26:54.388573"
+    "timestamp": "2026-11-29T05:02:49.474316"
   },
   "ppanggolin": {
     "count": 4,
-    "timestamp": "2026-11-22T04:26:56.951618"
+    "timestamp": "2026-11-29T05:02:51.791563"
   },
   "activepathways": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:02.208305"
+    "timestamp": "2026-11-29T05:02:56.454523"
   },
   "tourmaline": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:17.573314"
+    "timestamp": "2026-11-29T05:03:09.974468"
   },
   "mmseqs2-app": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:25.072818"
+    "timestamp": "2026-11-29T05:03:16.330522"
   },
   "pygtftk": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:35.174096"
+    "timestamp": "2026-11-29T05:03:25.787668"
   },
   "multienrichjam": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:42.333910"
+    "timestamp": "2026-11-29T05:03:32.099041"
   },
   "scispacy": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:57.179589"
+    "timestamp": "2026-11-29T05:03:45.755926"
   },
   "mixomics": {
     "count": 28,
-    "timestamp": "2026-11-22T04:27:58.506108"
+    "timestamp": "2026-11-29T05:03:46.893057"
   },
   "panaroo": {
     "count": 5,
-    "timestamp": "2026-11-22T04:28:13.239517"
+    "timestamp": "2026-11-29T05:03:59.104573"
   },
   "mobilitydb": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:19.527072"
+    "timestamp": "2026-11-29T05:04:04.938191"
   },
   "biaae": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:20.142380"
+    "timestamp": "2026-11-29T05:04:05.503310"
   },
   "ampliconsuite-pipeline": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:27.264084"
+    "timestamp": "2026-11-29T05:04:11.909525"
   },
   "multiassayworkshop": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:29.174600"
+    "timestamp": "2026-11-29T05:04:13.598600"
   },
   "pythonproteomics": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:38.947774"
+    "timestamp": "2026-11-29T05:04:22.509912"
   },
   "giotto": {
     "count": 3,
-    "timestamp": "2026-11-22T04:28:43.614851"
+    "timestamp": "2026-11-29T05:04:26.601809"
   },
   "scib": {
-    "count": 0,
-    "timestamp": "2026-11-22T04:28:57.434406"
+    "count": 1,
+    "timestamp": "2026-11-29T05:04:38.104781"
   },
   "mlrun": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:04.199129"
+    "timestamp": "2026-11-29T05:04:44.386999"
   },
   "ai_in_drug_discovery_progress": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:08.472476"
+    "timestamp": "2026-11-29T05:04:47.973071"
   },
   "tada": {
     "count": 11,
-    "timestamp": "2026-11-22T04:29:16.679668"
+    "timestamp": "2026-11-29T05:04:55.422471"
   },
   "de-stress": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:18.720354"
+    "timestamp": "2026-11-29T05:04:57.147750"
   },
   "genui": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:24.620985"
+    "timestamp": "2026-11-29T05:05:02.596252"
   },
   "spatiallibd": {
     "count": 2,
-    "timestamp": "2026-11-22T04:29:26.031023"
+    "timestamp": "2026-11-29T05:05:03.721675"
   },
   "easyamplicon": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:27.329459"
+    "timestamp": "2026-11-29T05:05:04.837061"
   },
   "scisa-tools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:31.133755"
+    "timestamp": "2026-11-29T05:05:08.330255"
   },
   "sttkit": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:31.713655"
+    "timestamp": "2026-11-29T05:05:08.878348"
   },
   "multipower": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:36.960057"
+    "timestamp": "2026-11-29T05:05:14.656574"
   },
   "muon": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:38.311455"
+    "timestamp": "2026-11-29T05:05:15.776899"
   },
   "guidance-for-multi-omics-and-multi-modal-data-integration-and-analysis-on-aws": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:40.929483"
+    "timestamp": "2026-11-29T05:05:18.108378"
   },
   "cecret": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:17.154271"
+    "timestamp": "2026-11-29T05:05:50.621467"
   },
   "aviary": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:17.750091"
+    "timestamp": "2026-11-29T05:05:51.195216"
   },
   "provis": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:19.052877"
+    "timestamp": "2026-11-29T05:05:52.312978"
   },
   "gatk-sv": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:20.366519"
+    "timestamp": "2026-11-29T05:05:53.623304"
   },
   "bayesspace": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:22.378323"
+    "timestamp": "2026-11-29T05:05:55.294649"
   },
   "metaworks": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:23.828697"
+    "timestamp": "2026-11-29T05:05:56.422143"
   },
   "airbyte": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:31.213789"
+    "timestamp": "2026-11-29T05:06:02.696640"
   },
   "tdc": {
     "count": 20,
-    "timestamp": "2026-11-22T04:30:42.876992"
+    "timestamp": "2026-11-29T05:06:13.023992"
   },
   "spatialdecon": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:43.467074"
+    "timestamp": "2026-11-29T05:06:13.585945"
   },
   "export-size": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:45.226644"
+    "timestamp": "2026-11-29T05:06:15.280858"
   },
   "spagcn": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:48.232353"
+    "timestamp": "2026-11-29T05:06:17.725117"
   },
   "spectre": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:48.956240"
+    "timestamp": "2026-11-29T05:06:18.310396"
   },
   "pangenome": {
-    "count": 1342,
-    "timestamp": "2026-11-22T04:30:54.529252"
+    "count": 1348,
+    "timestamp": "2026-11-29T05:06:23.614224"
   },
   "sharem": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:02.090378"
+    "timestamp": "2026-11-29T05:06:29.926976"
   },
   "evolocity": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:02.682376"
+    "timestamp": "2026-11-29T05:06:30.563835"
   },
   "fastqwiper": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:04.020214"
+    "timestamp": "2026-11-29T05:06:31.656280"
   },
   "mofapy2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:05.347749"
+    "timestamp": "2026-11-29T05:06:32.825522"
   },
   "scmdc": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:14.825133"
+    "timestamp": "2026-11-29T05:06:41.415976"
   },
   "muon.jl": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:20.131470"
+    "timestamp": "2026-11-29T05:06:45.985836"
   },
   "spatialge": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:22.917823"
+    "timestamp": "2026-11-29T05:06:48.273571"
   },
   "fastcat": {
     "count": 2,
-    "timestamp": "2026-11-22T04:31:24.248578"
+    "timestamp": "2026-11-29T05:06:49.431105"
   },
   "smprofiler": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:38.572989"
+    "timestamp": "2026-11-29T05:07:02.181483"
   },
   "alphafold": {
-    "count": 477,
-    "timestamp": "2026-11-22T04:31:41.698939"
+    "count": 484,
+    "timestamp": "2026-11-29T05:07:07.012371"
   },
   "colabfold": {
     "count": 18,
-    "timestamp": "2026-11-22T04:31:46.018402"
+    "timestamp": "2026-11-29T05:07:11.010596"
   },
   "alphafold-notebooks": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:48.864100"
+    "timestamp": "2026-11-29T05:07:13.321184"
   },
   "mowgli": {
     "count": 2,
-    "timestamp": "2026-11-22T04:31:49.584431"
+    "timestamp": "2026-11-29T05:07:13.891656"
   },
   "mudata": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:50.897387"
+    "timestamp": "2026-11-29T05:07:15.005249"
   },
   "gcap": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:56.020407"
+    "timestamp": "2026-11-29T05:07:19.712020"
   },
   "alphafold2import": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:57.189885"
+    "timestamp": "2026-11-29T05:07:20.898827"
   },
   "ppi-miner": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:57.772811"
+    "timestamp": "2026-11-29T05:07:21.460079"
   },
   "openfold": {
     "count": 8,
-    "timestamp": "2026-11-22T04:32:00.193315"
+    "timestamp": "2026-11-29T05:07:23.298641"
   },
   "tmtools": {
     "count": 2,
-    "timestamp": "2026-11-22T04:32:11.934868"
+    "timestamp": "2026-11-29T05:07:33.783622"
   },
   "alphafill": {
     "count": 2,
-    "timestamp": "2026-11-22T04:32:13.968667"
+    "timestamp": "2026-11-29T05:07:35.448835"
   },
   "ameta": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:14.560159"
+    "timestamp": "2026-11-29T05:07:36.003919"
   },
   "scdesign3": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:23.054546"
+    "timestamp": "2026-11-29T05:07:43.354176"
   },
   "ringtail": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:24.249140"
+    "timestamp": "2026-11-29T05:07:44.469252"
   },
   "lightning": {
     "count": 13,
-    "timestamp": "2026-11-22T04:32:29.412080"
+    "timestamp": "2026-11-29T05:07:49.095635"
   },
   "taxprofiler": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:30.726514"
+    "timestamp": "2026-11-29T05:07:50.207483"
   },
   "proteinfold": {
     "count": 9,
-    "timestamp": "2026-11-22T04:32:33.379679"
+    "timestamp": "2026-11-29T05:07:52.553123"
   },
   "vite-plugin-wasm": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:33.965225"
+    "timestamp": "2026-11-29T05:07:53.105032"
   },
   "scmultisim": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:35.284983"
+    "timestamp": "2026-11-29T05:07:54.235689"
   },
   "genomeassembler": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:42.365035"
+    "timestamp": "2026-11-29T05:08:00.103606"
   },
   "mrbiomics": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:44.575105"
+    "timestamp": "2026-11-29T05:08:01.941812"
   },
   "napari-spatialdata": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:47.364019"
+    "timestamp": "2026-11-29T05:08:04.188155"
   },
   "cebra": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:48.080717"
+    "timestamp": "2026-11-29T05:08:04.745683"
   },
   "multigrate": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:48.667394"
+    "timestamp": "2026-11-29T05:08:05.305247"
   },
   "panpop": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:55.783129"
+    "timestamp": "2026-11-29T05:08:11.579798"
   },
   "spatialdata": {
     "count": 7,
-    "timestamp": "2026-11-22T04:32:58.964752"
+    "timestamp": "2026-11-29T05:08:14.382581"
   },
   "mouse_organogenesis_10x_multiome_publication": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:05.388916"
+    "timestamp": "2026-11-29T05:08:20.056045"
   },
   "tmbed": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:05.986470"
+    "timestamp": "2026-11-29T05:08:20.676308"
   },
   "vertex-ai-alphafold-inference-pipeline": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:06.570015"
+    "timestamp": "2026-11-29T05:08:21.261388"
   },
   "apo2ph4": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:07.885090"
+    "timestamp": "2026-11-29T05:08:22.498562"
   },
   "transformerst": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:10.040357"
+    "timestamp": "2026-11-29T05:08:24.216145"
   },
   "roadies": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:12.646220"
+    "timestamp": "2026-11-29T05:08:26.475692"
   },
   "genomeassembly": {
     "count": 4,
-    "timestamp": "2026-11-22T04:33:13.317353"
+    "timestamp": "2026-11-29T05:08:27.071488"
   },
   "evobind": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:13.947072"
+    "timestamp": "2026-11-29T05:08:27.623854"
   },
   "nichecompass": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:14.534731"
+    "timestamp": "2026-11-29T05:08:28.248622"
   },
   "pyrovelocity": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:27.242027"
+    "timestamp": "2026-11-29T05:08:39.154814"
   },
   "protflash": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:29.368748"
+    "timestamp": "2026-11-29T05:08:40.831392"
   },
   "cytocommunity": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:34.404105"
+    "timestamp": "2026-11-29T05:08:45.348156"
   },
   "ankh": {
     "count": 14,
-    "timestamp": "2026-11-22T04:33:39.507223"
+    "timestamp": "2026-11-29T05:08:49.950972"
   },
   "symphony": {
     "count": 17,
-    "timestamp": "2026-11-22T04:33:46.605675"
+    "timestamp": "2026-11-29T05:08:55.317639"
   },
   "gpdl": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:47.770645"
+    "timestamp": "2026-11-29T05:08:56.444271"
   },
   "inmoose": {
     "count": 2,
-    "timestamp": "2026-11-22T04:33:51.018470"
+    "timestamp": "2026-11-29T05:08:59.311637"
   },
   "voltron": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:01.016812"
+    "timestamp": "2026-11-29T05:09:07.798450"
   },
   "simgen": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:03.370890"
+    "timestamp": "2026-11-29T05:09:10.165147"
   },
   "el-cptn": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:04.553121"
+    "timestamp": "2026-11-29T05:09:11.282274"
   },
   "metanet": {
     "count": 5,
-    "timestamp": "2026-11-22T04:34:05.139362"
+    "timestamp": "2026-11-29T05:09:11.853502"
   },
   "abmap": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:05.855620"
+    "timestamp": "2026-11-29T05:09:12.420263"
   },
   "integrate-chatgpt-in-excel-using-vba": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:07.022593"
+    "timestamp": "2026-11-29T05:09:13.678930"
   },
   "rakaia": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:07.610610"
+    "timestamp": "2026-11-29T05:09:14.347851"
   },
   "hummus": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:08.804136"
+    "timestamp": "2026-11-29T05:09:15.461825"
   },
   "ai4sci-micam": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:09.391921"
+    "timestamp": "2026-11-29T05:09:16.092054"
   },
   "alphafold-idp": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:17.244549"
+    "timestamp": "2026-11-29T05:09:23.023234"
   },
   "viral-protein-function-plm": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:18.422451"
+    "timestamp": "2026-11-29T05:09:24.152009"
   },
   "af_analysis": {
     "count": 3,
-    "timestamp": "2026-11-22T04:34:23.707400"
+    "timestamp": "2026-11-29T05:09:29.015642"
   },
   "af_unmasked": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:26.482812"
+    "timestamp": "2026-11-29T05:09:31.301585"
   },
   "oxbow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:27.202098"
+    "timestamp": "2026-11-29T05:09:31.949197"
   },
   "marsgt": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:29.576783"
+    "timestamp": "2026-11-29T05:09:34.406285"
   },
   "polaris": {
     "count": 7,
-    "timestamp": "2026-11-22T04:34:30.170813"
+    "timestamp": "2026-11-29T05:09:34.959920"
   },
   "ramanspy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:32.512450"
+    "timestamp": "2026-11-29T05:09:37.203908"
   },
   "sv_benchmark_cmrg_giab": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:39.778427"
+    "timestamp": "2026-11-29T05:09:44.071987"
   },
   "alphared": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:41.821598"
+    "timestamp": "2026-11-29T05:09:45.928958"
   },
   "sopa": {
     "count": 4,
-    "timestamp": "2026-11-22T04:34:48.890354"
+    "timestamp": "2026-11-29T05:09:52.236968"
   },
   "saprot": {
     "count": 9,
-    "timestamp": "2026-11-22T04:34:53.407492"
+    "timestamp": "2026-11-29T05:09:56.181331"
   },
   "tcgaplot": {
     "count": 2,
-    "timestamp": "2026-11-22T04:34:55.301154"
+    "timestamp": "2026-11-29T05:09:58.035665"
   },
   "bionemo-framework": {
     "count": 0,
@@ -3841,1063 +3841,1063 @@
   },
   "fraggen": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:57.245483"
+    "timestamp": "2026-11-29T05:09:59.784799"
   },
   "xomicsshiny": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:59.296077"
+    "timestamp": "2026-11-29T05:10:01.586087"
   },
   "protflow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:01.347797"
+    "timestamp": "2026-11-29T05:10:04.964027"
   },
   "afdistill": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:03.973723"
+    "timestamp": "2026-11-29T05:10:07.278567"
   },
   "uspnet": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:04.692548"
+    "timestamp": "2026-11-29T05:10:07.830798"
   },
   "meteor": {
     "count": 4,
-    "timestamp": "2026-11-22T04:35:05.998965"
+    "timestamp": "2026-11-29T05:10:08.948510"
   },
   "blazeseq": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:07.905690"
+    "timestamp": "2026-11-29T05:10:10.626926"
   },
   "scmultibench": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:11.322022"
+    "timestamp": "2026-11-29T05:10:13.460738"
   },
   "colora": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:12.625257"
+    "timestamp": "2026-11-29T05:10:14.644858"
   },
   "data-repo_plm-finetune-eval": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:13.874102"
+    "timestamp": "2026-11-29T05:10:15.763668"
   },
   "alphafind": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:14.589446"
+    "timestamp": "2026-11-29T05:10:16.330778"
   },
   "stereommv1": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:17.972396"
+    "timestamp": "2026-11-29T05:10:18.562492"
   },
   "xeniumspatialanalysis": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:19.766245"
+    "timestamp": "2026-11-29T05:10:20.465746"
   },
   "comet": {
     "count": 121,
-    "timestamp": "2026-11-22T04:35:22.255406"
+    "timestamp": "2026-11-29T05:10:22.718361"
   },
   "pcmol": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:22.991963"
+    "timestamp": "2026-11-29T05:10:23.279372"
   },
   "plm_swe": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:25.453225"
+    "timestamp": "2026-11-29T05:10:24.948452"
   },
   "graph-dit": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:26.196431"
+    "timestamp": "2026-11-29T05:10:25.500696"
   },
   "alphaflow": {
     "count": 4,
-    "timestamp": "2026-11-22T04:35:28.803824"
+    "timestamp": "2026-11-29T05:10:27.735557"
   },
   "afm-lis": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:30.792516"
+    "timestamp": "2026-11-29T05:10:29.472230"
   },
   "autoencodix": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:32.032121"
+    "timestamp": "2026-11-29T05:10:30.605609"
   },
   "scconfluence": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:33.394697"
+    "timestamp": "2026-11-29T05:10:32.719340"
   },
   "afsample2": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:33.980842"
+    "timestamp": "2026-11-29T05:10:33.335289"
   },
   "harpy": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:45.215025"
+    "timestamp": "2026-11-29T05:08:54.077509"
   },
   "mesa": {
-    "count": 46,
-    "timestamp": "2026-11-22T04:35:35.758925"
+    "count": 47,
+    "timestamp": "2026-11-29T05:10:35.034542"
   },
   "mogaaap": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:36.930448"
+    "timestamp": "2026-11-29T05:10:36.144292"
   },
   "dockm8": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:38.395321"
+    "timestamp": "2026-11-29T05:10:37.319629"
   },
   "celldega": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:42.441381"
+    "timestamp": "2026-11-29T05:10:40.280788"
   },
   "instructplm": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:44.324572"
+    "timestamp": "2026-11-29T05:10:41.965421"
   },
   "alphafold-decoded": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:45.507308"
+    "timestamp": "2026-11-29T05:10:43.102002"
   },
   "nicheformer": {
     "count": 2,
-    "timestamp": "2026-11-22T04:35:48.711642"
+    "timestamp": "2026-11-29T05:10:46.130990"
   },
   "progen2-finetuning": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:49.430507"
+    "timestamp": "2026-11-29T05:10:46.737549"
   },
   "bin2cell": {
     "count": 2,
-    "timestamp": "2026-11-22T04:35:50.037371"
+    "timestamp": "2026-11-29T05:10:47.294883"
   },
   "saprothub": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:53.161445"
+    "timestamp": "2026-11-29T05:10:50.201314"
   },
   "open-af3": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:54.469953"
+    "timestamp": "2026-11-29T05:10:51.371277"
   },
   "egdb": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:55.649252"
+    "timestamp": "2026-11-29T05:10:52.497234"
   },
   "lsabgc-pan": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:56.829033"
+    "timestamp": "2026-11-29T05:10:53.689459"
   },
   "protrek": {
     "count": 2,
-    "timestamp": "2026-11-22T04:35:57.997819"
+    "timestamp": "2026-11-29T05:10:54.867971"
   },
   "mulan": {
     "count": 4,
-    "timestamp": "2026-11-22T04:36:00.491925"
+    "timestamp": "2026-11-29T05:10:57.345518"
   },
   "plm-interact": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:02.186861"
+    "timestamp": "2026-11-29T05:10:58.460733"
   },
   "seqdance": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:03.373082"
+    "timestamp": "2026-11-29T05:10:59.666138"
   },
   "scdownstream": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:06.033757"
+    "timestamp": "2026-11-29T05:11:02.005199"
   },
   "easymultiomics": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:06.749847"
+    "timestamp": "2026-11-29T05:11:02.555370"
   },
   "etflow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:07.949730"
+    "timestamp": "2026-11-29T05:11:03.766086"
   },
   "mofaflex": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:09.146044"
+    "timestamp": "2026-11-29T05:11:04.858999"
   },
   "cosdata": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:09.731464"
+    "timestamp": "2026-11-29T05:11:05.441638"
   },
   "sgs": {
     "count": 79,
-    "timestamp": "2026-11-22T04:36:11.663202"
+    "timestamp": "2026-11-29T05:11:07.140212"
   },
   "dplm": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:13.596626"
+    "timestamp": "2026-11-29T05:11:09.085787"
   },
   "scstgcn": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:14.900077"
+    "timestamp": "2026-11-29T05:11:10.249265"
   },
   "scniche": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:15.486215"
+    "timestamp": "2026-11-29T05:11:10.861643"
   },
   "plotlars": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:16.075496"
+    "timestamp": "2026-11-29T05:11:11.419638"
   },
   "segger_dev": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:17.248633"
+    "timestamp": "2026-11-29T05:11:12.540617"
   },
   "semla-flow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:20.185082"
+    "timestamp": "2026-11-29T05:11:15.651984"
   },
   "bindcraft": {
     "count": 2,
-    "timestamp": "2026-11-22T04:36:21.936480"
+    "timestamp": "2026-11-29T05:11:17.376305"
   },
   "spatialppiv2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:26.106934"
+    "timestamp": "2026-11-29T05:11:20.823588"
   },
   "enact-pipeline": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:26.693925"
+    "timestamp": "2026-11-29T05:11:21.442898"
   },
   "drvi": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:27.277952"
+    "timestamp": "2026-11-29T05:11:21.997578"
   },
   "alpharing": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:27.859522"
+    "timestamp": "2026-11-29T05:11:22.563708"
   },
   "rgfn": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:28.490821"
+    "timestamp": "2026-11-29T05:11:23.124910"
   },
   "aiagents4pharma": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:29.074092"
+    "timestamp": "2026-11-29T05:11:23.680137"
   },
   "interplm": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:32.254566"
+    "timestamp": "2026-11-29T05:11:26.488642"
   },
   "asign": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:32.836200"
+    "timestamp": "2026-11-29T05:11:27.044031"
   },
   "alphafold3": {
-    "count": 135,
-    "timestamp": "2026-11-22T04:36:33.558068"
+    "count": 138,
+    "timestamp": "2026-11-29T05:11:27.602311"
   },
   "alphafold3-gui": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:36.044495"
+    "timestamp": "2026-11-29T05:11:30.022131"
   },
   "alphafold3_tools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:39.334349"
+    "timestamp": "2026-11-29T05:11:33.065946"
   },
   "faplm": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:39.919353"
+    "timestamp": "2026-11-29T05:11:33.626062"
   },
   "phoregen": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:43.645711"
+    "timestamp": "2026-11-29T05:11:36.996948"
   },
   "evolvex": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:44.231502"
+    "timestamp": "2026-11-29T05:11:37.551333"
   },
   "lc-plm": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:46.135436"
+    "timestamp": "2026-11-29T05:11:38.670942"
   },
   "protacfold": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:50.548534"
+    "timestamp": "2026-11-29T05:11:42.609830"
   },
   "actseek": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:52.038709"
+    "timestamp": "2026-11-29T05:11:43.794958"
   },
   "lrsomatic": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:53.835395"
+    "timestamp": "2026-11-29T05:11:45.547730"
   },
   "alphafold3-conda-install": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:55.007416"
+    "timestamp": "2026-11-29T05:11:46.732790"
   },
   "spatialex": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:56.887667"
+    "timestamp": "2026-11-29T05:11:48.405978"
   },
   "arkflow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:00.805315"
+    "timestamp": "2026-11-29T05:11:51.957265"
   },
   "pmgen": {
     "count": 1,
-    "timestamp": "2026-11-22T04:37:03.285361"
+    "timestamp": "2026-11-29T05:11:54.382728"
   },
   "pplm": {
     "count": 3,
-    "timestamp": "2026-11-22T04:37:04.620530"
+    "timestamp": "2026-11-29T05:11:55.585858"
   },
   "ai_quantum_drug_discovery": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:06.559439"
+    "timestamp": "2026-11-29T05:11:57.308053"
   },
   "propmolflow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:07.302053"
+    "timestamp": "2026-11-29T05:11:57.869181"
   },
   "materialmvp": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:08.018307"
+    "timestamp": "2026-11-29T05:11:58.439666"
   },
   "rag-esm": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:15.335281"
+    "timestamp": "2026-11-29T05:12:04.581785"
   },
   "mfdesign": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:18.403612"
+    "timestamp": "2026-11-29T05:12:07.494133"
   },
   "tabasco": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:24.235413"
+    "timestamp": "2026-11-29T05:12:13.654194"
   },
   "openalpha_evolve": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:25.532733"
+    "timestamp": "2026-11-29T05:12:14.774812"
   },
   "alphafold-mcp-server": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:27.889147"
+    "timestamp": "2026-11-29T05:12:16.993879"
   },
   "lucavirus": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:28.473311"
+    "timestamp": "2026-11-29T05:12:17.551534"
   },
   "flips": {
     "count": 14,
-    "timestamp": "2026-11-22T04:37:29.068719"
+    "timestamp": "2026-11-29T05:12:18.109871"
   },
   "alphafold3-architecture-walkthrough": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:31.166356"
+    "timestamp": "2026-11-29T05:12:19.821178"
   },
   "molly": {
     "count": 2,
-    "timestamp": "2026-11-22T04:37:31.754521"
+    "timestamp": "2026-11-29T05:12:20.400324"
   },
   "foldcraft": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:32.339837"
+    "timestamp": "2026-11-29T05:12:20.965081"
   },
   "amix-1": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:34.739052"
+    "timestamp": "2026-11-29T05:12:23.264744"
   },
   "mber-open": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:45.112232"
+    "timestamp": "2026-11-29T05:12:32.932620"
   },
   "proteindj": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:46.422301"
+    "timestamp": "2026-11-29T05:12:34.118077"
   },
   "2025-neurips-hsacc": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:47.016066"
+    "timestamp": "2026-11-29T05:12:34.706426"
   },
   "tcbb-simkf": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:50.228906"
+    "timestamp": "2026-11-29T05:12:37.556252"
   },
   "openfold-3": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:50.938126"
+    "timestamp": "2026-11-29T05:12:38.097520"
   },
   "omixbench": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:52.376922"
+    "timestamp": "2026-11-29T05:12:39.275089"
   },
   "sgi-bench": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:58.988359"
+    "timestamp": "2026-11-29T05:12:45.584284"
   },
   "protprofilemd": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:02.963735"
+    "timestamp": "2026-11-29T05:12:49.071157"
   },
   "odesign-pipeline": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:04.265217"
+    "timestamp": "2026-11-29T05:12:50.209641"
   },
   "medgeclaw": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:10.114845"
+    "timestamp": "2026-11-29T05:12:55.448891"
   },
   "braker": {
     "count": 6,
-    "timestamp": "2026-11-22T04:27:51.961594"
+    "timestamp": "2026-11-29T05:03:41.103777"
   },
   "dmpfold2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:41.562464"
+    "timestamp": "2026-11-29T05:06:11.895353"
   },
   "dips-plus": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:39.170630"
+    "timestamp": "2026-11-29T05:07:02.737643"
   },
   "msagen": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:17.299189"
+    "timestamp": "2026-11-29T05:08:30.493614"
   },
   "galba": {
     "count": 3,
-    "timestamp": "2026-11-22T04:33:38.912218"
+    "timestamp": "2026-11-29T05:08:49.346782"
   },
   "minifold": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:20.297018"
+    "timestamp": "2026-11-29T05:12:09.258517"
   },
   "rsem": {
     "count": 17,
-    "timestamp": "2026-11-22T04:23:58.077214"
+    "timestamp": "2026-11-29T05:00:07.436391"
   },
   "miscmetabar": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:14.073722"
+    "timestamp": "2026-11-29T05:05:47.674743"
   },
   "m3-jepa": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:17.833524"
+    "timestamp": "2026-11-29T05:11:13.156984"
   },
   "phap": {
     "count": 4,
-    "timestamp": "2026-11-22T04:37:03.998539"
+    "timestamp": "2026-11-29T05:11:54.935542"
   },
   "ng-diagram": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:17.825071"
+    "timestamp": "2026-11-29T05:12:06.918049"
   },
   "computer_vision_spatial_omics": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:43.350569"
+    "timestamp": "2026-11-29T05:12:31.234808"
   },
   "ssake": {
     "count": 4,
-    "timestamp": "2026-11-22T04:24:40.770312"
+    "timestamp": "2026-11-29T05:00:52.309733"
   },
   "arcs": {
     "count": 44,
-    "timestamp": "2026-11-22T04:25:54.425198"
+    "timestamp": "2026-11-29T05:01:59.043552"
   },
   "rna-bloom": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:40.330527"
+    "timestamp": "2026-11-29T05:03:30.396225"
   },
   "ntjoin": {
     "count": 1,
-    "timestamp": "2026-11-22T04:28:47.413814"
+    "timestamp": "2026-11-29T05:04:30.058127"
   },
   "compositional": {
-    "count": 1057,
-    "timestamp": "2026-11-22T04:30:09.948418"
+    "count": 1063,
+    "timestamp": "2026-11-29T05:05:43.572348"
   },
   "rapids-singlecell": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:33.442199"
+    "timestamp": "2026-11-29T05:06:57.472855"
   },
   "lumpy-sv": {
     "count": 1,
-    "timestamp": "2026-11-22T04:24:05.605687"
+    "timestamp": "2026-11-29T05:00:14.790269"
   },
   "simplesam": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:08.771281"
+    "timestamp": "2026-11-29T05:01:16.048288"
   },
   "phaser": {
     "count": 5,
-    "timestamp": "2026-11-22T04:25:25.795793"
+    "timestamp": "2026-11-29T05:01:33.017556"
   },
   "clusterexperiment": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:29.722533"
+    "timestamp": "2026-11-29T05:01:36.412593"
   },
   "conos": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:45.571291"
+    "timestamp": "2026-11-29T05:03:35.111027"
   },
   "kallistobustools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:49.525654"
+    "timestamp": "2026-11-29T05:04:31.738012"
   },
   "microeco": {
     "count": 2,
-    "timestamp": "2026-11-22T04:30:00.610563"
+    "timestamp": "2026-11-29T05:05:35.544461"
   },
   "bopep": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:34.746006"
+    "timestamp": "2026-11-29T05:11:28.843822"
   },
   "chatspatial": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:22.210736"
+    "timestamp": "2026-11-29T05:12:11.959166"
   },
   "svpg": {
     "count": 1,
-    "timestamp": "2026-11-22T04:37:30.449618"
+    "timestamp": "2026-11-29T05:12:19.264144"
   },
   "ilesta": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:42.036937"
+    "timestamp": "2026-11-29T05:12:30.116989"
   },
   "gitcomet": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:03.681441"
+    "timestamp": "2026-11-29T05:12:49.630340"
   },
   "drugclaw": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:12.024825"
+    "timestamp": "2026-11-29T05:12:57.206112"
   },
   "guacamole": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:29.138740"
+    "timestamp": "2026-11-29T05:00:39.650256"
   },
   "scnym": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:58.600037"
+    "timestamp": "2026-11-29T05:04:39.220116"
   },
   "humanpilot": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:25.313714"
+    "timestamp": "2026-11-29T05:05:03.157620"
   },
   "immunopipe": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:36.809750"
+    "timestamp": "2026-11-29T05:07:00.325037"
   },
   "bwa-meme": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:56.603768"
+    "timestamp": "2026-11-29T05:07:20.275939"
   },
   "nanoranger": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:02.619954"
+    "timestamp": "2026-11-29T05:08:17.786761"
   },
   "alphafold3-pytorch": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:53.885443"
+    "timestamp": "2026-11-29T05:10:50.755478"
   },
   "ml_conformer_generator": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:49.114537"
+    "timestamp": "2026-11-29T05:11:41.475266"
   },
   "batchdocking--automated_workflow_based_on_autodock-gpu": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:12.516923"
+    "timestamp": "2026-11-29T05:12:02.325595"
   },
   "rctd-py": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:10.702103"
+    "timestamp": "2026-11-29T05:12:56.067344"
   },
   "omicsclaw": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:13.194094"
+    "timestamp": "2026-11-29T05:12:58.408003"
   },
   "openclaw-chat-history-import": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:13.781435"
+    "timestamp": "2026-11-29T05:12:58.982410"
   },
   "derfinder": {
     "count": 2,
-    "timestamp": "2026-11-22T04:24:15.036361"
+    "timestamp": "2026-11-29T05:00:23.621567"
   },
   "vcf-annotator": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:35.403688"
+    "timestamp": "2026-11-29T05:00:47.733325"
   },
   "rnaseqgene": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:24.477627"
+    "timestamp": "2026-11-29T05:03:15.696106"
   },
   "bsa": {
-    "count": 302,
-    "timestamp": "2026-11-22T04:30:26.657563"
+    "count": 303,
+    "timestamp": "2026-11-29T05:05:58.715130"
   },
   "sctriangulate": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:26.245058"
+    "timestamp": "2026-11-29T05:06:51.761272"
   },
   "panagram": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:26.062643"
+    "timestamp": "2026-11-29T05:08:38.004937"
   },
   "longcallr": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:38.610097"
+    "timestamp": "2026-11-29T05:09:42.788250"
   },
   "verifybamid": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:36.229699"
+    "timestamp": "2026-11-29T05:01:42.084518"
   },
   "savvy": {
     "count": 13,
-    "timestamp": "2026-11-22T04:26:01.119340"
+    "timestamp": "2026-11-29T05:02:04.172653"
   },
   "elisa": {
-    "count": 2758,
-    "timestamp": "2026-11-22T04:34:38.025449"
+    "count": 2766,
+    "timestamp": "2026-11-29T05:09:42.235246"
   },
   "xtrimopglm": {
     "count": 3,
-    "timestamp": "2026-11-22T04:37:09.996809"
+    "timestamp": "2026-11-29T05:12:00.094458"
   },
   "nicheflow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:44.521784"
+    "timestamp": "2026-11-29T05:12:32.367678"
   },
   "scientific-agent-skills": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:49.511977"
+    "timestamp": "2026-11-29T05:12:36.966405"
   },
   "spalp": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:58.323312"
+    "timestamp": "2026-11-29T05:12:45.022985"
   },
   "sciagent-skills": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:08.919674"
+    "timestamp": "2026-11-29T05:12:54.262173"
   },
   "ms_peak_picker": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:36.822506"
+    "timestamp": "2026-11-29T05:01:42.672029"
   },
   "easysfs": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:03.496781"
+    "timestamp": "2026-11-29T05:02:06.434359"
   },
   "normalisr": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:46.356655"
+    "timestamp": "2026-11-29T05:05:22.848283"
   },
   "multifish": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:06.645700"
+    "timestamp": "2026-11-29T05:06:33.936966"
   },
   "flowcept": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:41.667589"
+    "timestamp": "2026-11-29T05:08:51.711917"
   },
   "afprofile": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:33.104479"
+    "timestamp": "2026-11-29T05:09:37.774564"
   },
   "quantum-transformer": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:56.299352"
+    "timestamp": "2026-11-29T05:11:47.848693"
   },
   "canvas": {
     "count": 28,
-    "timestamp": "2026-11-22T04:25:15.247849"
+    "timestamp": "2026-11-29T05:01:21.988125"
   },
   "mspc": {
-    "count": 7,
-    "timestamp": "2026-11-22T04:26:41.840783"
+    "count": 0,
+    "timestamp": "2026-11-29T05:02:38.498957"
   },
   "fegenie": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:01.209049"
+    "timestamp": "2026-11-29T05:03:49.241354"
   },
   "movingpandas": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:12.519427"
+    "timestamp": "2026-11-29T05:03:58.535089"
   },
   "stereoscope": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:04.942502"
+    "timestamp": "2026-11-29T05:04:44.974626"
   },
   "disoflag": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:03.245535"
+    "timestamp": "2026-11-29T05:10:06.712528"
   },
   "omicskit": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:05.446606"
+    "timestamp": "2026-11-29T05:11:01.453372"
   },
   "thyra": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:29.654618"
+    "timestamp": "2026-11-29T05:11:24.228624"
   },
   "hprcv2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:33.515735"
+    "timestamp": "2026-11-29T05:12:22.144147"
   },
   "bioagents": {
     "count": 5,
-    "timestamp": "2026-11-22T04:37:48.924726"
+    "timestamp": "2026-11-29T05:12:36.400565"
   },
   "chromvar": {
     "count": 3,
-    "timestamp": "2026-11-22T04:25:28.537018"
+    "timestamp": "2026-11-29T05:01:35.303036"
   },
   "meringue": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:28.411582"
+    "timestamp": "2026-11-29T05:03:19.307858"
   },
   "topec": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:23.719847"
+    "timestamp": "2026-11-29T05:10:23.828743"
   },
   "bwa-fastalign": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:47.899309"
+    "timestamp": "2026-11-29T05:11:40.362921"
   },
   "segtraq": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:37.355711"
+    "timestamp": "2026-11-29T05:12:26.134260"
   },
   "lobster": {
     "count": 22,
-    "timestamp": "2026-11-22T04:37:39.544930"
+    "timestamp": "2026-11-29T05:12:27.896512"
   },
   "aurora": {
     "count": 142,
-    "timestamp": "2026-11-22T04:38:19.313032"
+    "timestamp": "2026-11-29T05:13:03.549417"
   },
   "comet-cc": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:20.753516"
+    "timestamp": "2026-11-29T05:13:04.679467"
   },
   "baysor": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:18.938280"
+    "timestamp": "2026-11-29T05:04:04.373694"
   },
   "pato": {
     "count": 7,
-    "timestamp": "2026-11-22T04:29:36.368263"
+    "timestamp": "2026-11-29T05:05:14.099414"
   },
   "ont-ampseq": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:26.785091"
+    "timestamp": "2026-11-29T05:10:26.064423"
   },
   "scotch": {
     "count": 4,
-    "timestamp": "2026-11-22T04:35:51.957825"
+    "timestamp": "2026-11-29T05:10:49.052979"
   },
   "carafe": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:19.602157"
+    "timestamp": "2026-11-29T05:11:15.106187"
   },
   "finest": {
     "count": 23,
-    "timestamp": "2026-11-22T04:36:36.688882"
+    "timestamp": "2026-11-29T05:11:30.588419"
   },
   "scnotebooks": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:41.878971"
+    "timestamp": "2026-11-29T05:11:35.340892"
   },
   "cell-annotator": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:42.462697"
+    "timestamp": "2026-11-29T05:11:35.892532"
   },
   "af_pipeline": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:44.816004"
+    "timestamp": "2026-11-29T05:11:38.116174"
   },
   "crypto-ai-trading-bot": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:21.341263"
+    "timestamp": "2026-11-29T05:13:05.231276"
   },
   "genie3": {
-    "count": 29,
-    "timestamp": "2026-11-22T04:38:22.516987"
+    "count": 30,
+    "timestamp": "2026-11-29T05:13:06.423352"
   },
   "frmatch": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:28.575040"
+    "timestamp": "2026-11-29T05:04:13.032700"
   },
   "alphaquant": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:47.505931"
+    "timestamp": "2026-11-29T05:06:17.071268"
   },
   "bgcflow": {
     "count": 1,
-    "timestamp": "2026-11-22T04:31:59.598287"
+    "timestamp": "2026-11-29T05:07:22.581594"
   },
   "bambu-pipe": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:20.351667"
+    "timestamp": "2026-11-29T05:10:21.032686"
   },
   "helm-gpt": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:21.534512"
+    "timestamp": "2026-11-29T05:10:22.160174"
   },
   "recall": {
-    "count": 1330,
-    "timestamp": "2026-11-22T04:36:22.535213"
+    "count": 1336,
+    "timestamp": "2026-11-29T05:11:17.934497"
   },
   "concert": {
     "count": 374,
-    "timestamp": "2026-11-22T04:37:38.931199"
+    "timestamp": "2026-11-29T05:12:27.312602"
   },
   "medical-research-skills": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:06.295245"
+    "timestamp": "2026-11-29T05:12:51.970380"
   },
   "odon": {
     "count": 1,
-    "timestamp": "2026-11-22T04:38:15.123225"
+    "timestamp": "2026-11-29T05:13:00.112629"
   },
   "higgsfield-claude-skills": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:18.593032"
+    "timestamp": "2026-11-29T05:13:02.991886"
   },
   "degify": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:23.109471"
+    "timestamp": "2026-11-29T05:13:06.999285"
   },
   "svtyper": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:38.762997"
+    "timestamp": "2026-11-29T05:00:50.595886"
   },
   "gwas2vcf": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:21.457651"
+    "timestamp": "2026-11-29T05:04:06.679360"
   },
   "pipecomp": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:13.452929"
+    "timestamp": "2026-11-29T05:04:52.620684"
   },
   "tmexplorer": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:12.888964"
+    "timestamp": "2026-11-29T05:05:46.557247"
   },
   "flavonoidfriday": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:13.608512"
+    "timestamp": "2026-11-29T05:06:40.301679"
   },
   "myb_annotator": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:48.272555"
+    "timestamp": "2026-11-29T05:07:12.772084"
   },
   "lhai36366": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:23.644298"
+    "timestamp": "2026-11-29T05:07:43.913310"
   },
   "redeconve": {
     "count": 1,
-    "timestamp": "2026-11-22T04:33:28.557711"
+    "timestamp": "2026-11-29T05:08:40.274871"
   },
   "moleculediffusiontransformer": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:20.345891"
+    "timestamp": "2026-11-29T05:09:26.013115"
   },
   "spaim": {
     "count": 2,
-    "timestamp": "2026-11-22T04:35:56.243213"
+    "timestamp": "2026-11-29T05:10:53.068642"
   },
   "genex-ai": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:25.465411"
+    "timestamp": "2026-11-29T05:13:09.403625"
   },
   "cs2-external-cheat-2026": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:27.248018"
+    "timestamp": "2026-11-29T05:13:11.129979"
   },
   "super-focus": {
     "count": 3,
-    "timestamp": "2026-11-22T04:26:10.516978"
+    "timestamp": "2026-11-29T05:02:12.031667"
   },
   "stream-chain": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:31.254914"
+    "timestamp": "2026-11-29T05:03:22.307380"
   },
   "long-read-proteogenomics": {
     "count": 4,
-    "timestamp": "2026-11-22T04:30:50.298092"
+    "timestamp": "2026-11-29T05:06:19.509481"
   },
   "birdman": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:55.242642"
+    "timestamp": "2026-11-29T05:06:24.172693"
   },
   "mopline": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:41.045376"
+    "timestamp": "2026-11-29T05:07:58.910182"
   },
   "temstapro": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:13.601763"
+    "timestamp": "2026-11-29T05:09:20.019209"
   },
   "tumourevo": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:27.369725"
+    "timestamp": "2026-11-29T05:10:26.626076"
   },
   "spatialaxe": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:40.143834"
+    "timestamp": "2026-11-29T05:10:38.567408"
   },
   "proteopy": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:26.118241"
+    "timestamp": "2026-11-29T05:12:15.329132"
   },
   "bgpt-mcp": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:08.201115"
+    "timestamp": "2026-11-29T05:12:53.703082"
   },
   "parsington": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:53.818529"
+    "timestamp": "2026-11-29T05:01:03.692468"
   },
   "pygc": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:02.281997"
+    "timestamp": "2026-11-29T05:04:42.678274"
   },
   "gaep": {
     "count": 1,
-    "timestamp": "2026-11-22T04:32:26.795813"
+    "timestamp": "2026-11-29T05:07:46.751479"
   },
   "metaproviz": {
     "count": 1,
-    "timestamp": "2026-11-22T04:34:27.803692"
+    "timestamp": "2026-11-29T05:09:32.634986"
   },
   "clinical-genomics": {
     "count": 321,
-    "timestamp": "2026-11-22T04:35:17.249047"
+    "timestamp": "2026-11-29T05:10:18.008274"
   },
   "spatialleiden": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:59.769416"
+    "timestamp": "2026-11-29T05:10:56.753536"
   },
   "computational-metabolomics-review": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:00.164672"
+    "timestamp": "2026-11-29T05:12:46.691282"
   },
   "phenopixel": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:27.836526"
+    "timestamp": "2026-11-29T05:13:11.694720"
   },
   "quast": {
     "count": 21,
-    "timestamp": "2026-11-22T04:24:02.947649"
+    "timestamp": "2026-11-29T05:00:11.997175"
   },
   "viewbs": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:58.220742"
+    "timestamp": "2026-11-29T05:02:01.892788"
   },
   "idbacapp": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:53.216130"
+    "timestamp": "2026-11-29T05:02:48.267423"
   },
   "fingerprint_maps": {
     "count": 6,
-    "timestamp": "2026-11-22T04:26:59.785538"
+    "timestamp": "2026-11-29T05:02:54.180301"
   },
   "diffgram": {
     "count": 0,
-    "timestamp": "2026-11-22T04:27:55.956431"
+    "timestamp": "2026-11-29T05:03:44.576483"
   },
   "mageckflute": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:03.242371"
+    "timestamp": "2026-11-29T05:03:50.927916"
   },
   "patchwork": {
     "count": 41,
-    "timestamp": "2026-11-22T04:31:27.009079"
+    "timestamp": "2026-11-29T05:06:52.390109"
   },
   "pepnet": {
     "count": 2,
-    "timestamp": "2026-11-22T04:32:21.722125"
+    "timestamp": "2026-11-29T05:07:42.247993"
   },
   "pixelator": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:50.065945"
+    "timestamp": "2026-11-29T05:09:53.345944"
   },
   "fastplms": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:41.098420"
+    "timestamp": "2026-11-29T05:11:34.784145"
   },
   "phoenix": {
     "count": 71,
-    "timestamp": "2026-11-22T04:37:43.940257"
+    "timestamp": "2026-11-29T05:12:31.801662"
   },
   "fasterfasta": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:54.884100"
+    "timestamp": "2026-11-29T05:12:41.594362"
   },
   "notame": {
     "count": 2,
-    "timestamp": "2026-11-22T04:29:29.825491"
+    "timestamp": "2026-11-29T05:05:07.218391"
   },
   "minibwa": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:47.749393"
+    "timestamp": "2026-11-29T05:12:35.258119"
   },
   "segger": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:55.596153"
+    "timestamp": "2026-11-29T05:12:42.158061"
   },
   "deggo": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:33.893074"
+    "timestamp": "2026-11-29T05:13:17.019189"
   },
   "cgat": {
     "count": 6,
-    "timestamp": "2026-11-22T04:25:40.294590"
+    "timestamp": "2026-11-29T05:01:46.864015"
   },
   "vsnp": {
     "count": 1,
-    "timestamp": "2026-11-22T04:26:02.313718"
+    "timestamp": "2026-11-29T05:02:05.285753"
   },
   "bionemo-recipes": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:56.655971"
+    "timestamp": "2026-11-29T05:09:59.153769"
   },
   "limpa": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:46.723095"
+    "timestamp": "2026-11-29T05:11:39.243211"
   },
   "foldback": {
     "count": 14,
-    "timestamp": "2026-11-22T04:38:12.605621"
+    "timestamp": "2026-11-29T05:12:57.846692"
   },
   "livia": {
     "count": 13,
-    "timestamp": "2026-11-22T04:38:14.414130"
+    "timestamp": "2026-11-29T05:12:59.543918"
   },
   "autozyme": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:31.278194"
+    "timestamp": "2026-11-29T05:13:14.695314"
   },
   "quickbooks-windows-master": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:32.708228"
+    "timestamp": "2026-11-29T05:13:15.821645"
   },
   "fastrgz": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:34.494717"
+    "timestamp": "2026-11-29T05:13:17.576641"
   },
   "stix": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:27.003805"
+    "timestamp": "2026-11-29T05:02:25.768764"
   },
   "mogcn": {
     "count": 4,
-    "timestamp": "2026-11-22T04:31:52.680463"
+    "timestamp": "2026-11-29T05:07:16.751628"
   },
   "protein-contaminant-libraries-for-dda-and-dia-proteomics": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:32.047251"
+    "timestamp": "2026-11-29T05:07:51.389586"
   },
   "dense-homolog-retrieval": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:36.410310"
+    "timestamp": "2026-11-29T05:08:47.090293"
   },
   "xfold": {
     "count": 2,
-    "timestamp": "2026-11-22T04:36:38.613255"
+    "timestamp": "2026-11-29T05:11:32.413707"
   },
   "coscientist": {
     "count": 0,
@@ -4905,483 +4905,483 @@
   },
   "cellatria": {
     "count": 1,
-    "timestamp": "2026-11-22T04:37:38.074486"
+    "timestamp": "2026-11-29T05:12:26.689361"
   },
   "prot2prop": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:05.583461"
+    "timestamp": "2026-11-29T05:12:51.414468"
   },
   "deepspotm": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:31.993421"
+    "timestamp": "2026-11-29T05:13:15.259562"
   },
   "bamboo-hr-employee-flow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:37.126756"
+    "timestamp": "2026-11-29T05:13:19.862647"
   },
   "claude-science-ai-app": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:38.356312"
+    "timestamp": "2026-11-29T05:13:21.056196"
   },
   "unicycler": {
     "count": 48,
-    "timestamp": "2026-11-22T04:25:42.339289"
+    "timestamp": "2026-11-29T05:01:48.523997"
   },
   "fast-plast": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:50.950215"
+    "timestamp": "2026-11-29T05:01:56.120841"
   },
   "big-map": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:49.123209"
+    "timestamp": "2026-11-29T05:05:25.323894"
   },
   "variant-calling-pipeline-gatk4": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:52.224708"
+    "timestamp": "2026-11-29T05:05:28.192673"
   },
   "rapdtool": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:06.507407"
+    "timestamp": "2026-11-29T05:07:29.084926"
   },
   "pancg": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:36.640425"
+    "timestamp": "2026-11-29T05:12:25.194528"
   },
   "pair-representation-scaling": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:45.701530"
+    "timestamp": "2026-11-29T05:12:33.563285"
   },
   "precision-medicine-mcp": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:51.664885"
+    "timestamp": "2026-11-29T05:12:38.649417"
   },
   "karyoscope": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:26.060968"
+    "timestamp": "2026-11-29T05:13:10.019315"
   },
   "catif-rl": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:26.664568"
+    "timestamp": "2026-11-29T05:13:10.571180"
   },
   "protsyntax": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:35.945683"
+    "timestamp": "2026-11-29T05:13:18.693304"
   },
   "icml2026-ai-bio": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:40.264823"
+    "timestamp": "2026-11-29T05:13:22.719203"
   },
   "poplddecay": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:53.833814"
+    "timestamp": "2026-11-29T05:01:58.420464"
   },
   "microbiome.jl": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:48.458598"
+    "timestamp": "2026-11-29T05:02:44.215207"
   },
   "xpore": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:30.413191"
+    "timestamp": "2026-11-29T05:05:07.780763"
   },
   "cadd-sv": {
     "count": 1,
-    "timestamp": "2026-11-22T04:29:33.884756"
+    "timestamp": "2026-11-29T05:05:11.186415"
   },
   "guidescan-cli": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:42.154799"
+    "timestamp": "2026-11-29T05:06:12.467125"
   },
   "pharokka": {
     "count": 3,
-    "timestamp": "2026-11-22T04:32:17.364993"
+    "timestamp": "2026-11-29T05:07:38.297987"
   },
   "epinformer": {
     "count": 1,
-    "timestamp": "2026-11-22T04:35:20.936512"
+    "timestamp": "2026-11-29T05:10:21.598404"
   },
   "snputils": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:31.666942"
+    "timestamp": "2026-11-29T05:11:25.921338"
   },
   "ramanbiolib": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:10.585074"
+    "timestamp": "2026-11-29T05:12:00.652742"
   },
   "flashdeconv": {
     "count": 7,
-    "timestamp": "2026-11-22T04:37:59.581329"
+    "timestamp": "2026-11-29T05:12:46.144964"
   },
   "spmind": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:24.280909"
+    "timestamp": "2026-11-29T05:13:08.246982"
   },
   "histopia": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:29.133763"
+    "timestamp": "2026-11-29T05:13:12.952169"
   },
   "fp-tools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:30.563517"
+    "timestamp": "2026-11-29T05:13:14.137091"
   },
   "wisp-science": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:37.710416"
+    "timestamp": "2026-11-29T05:13:20.416628"
   },
   "unofficial-davinci-mcp": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:42.187692"
+    "timestamp": "2026-11-29T05:13:25.076835"
   },
   "flashfry": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:51.213876"
+    "timestamp": "2026-11-29T05:01:01.405340"
   },
   "smoothie": {
     "count": 1,
-    "timestamp": "2026-11-22T04:37:01.524067"
+    "timestamp": "2026-11-29T05:11:52.511708"
   },
   "tt-bio": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:13.109044"
+    "timestamp": "2026-11-29T05:12:02.880634"
   },
   "motif": {
-    "count": 4670,
-    "timestamp": "2026-11-22T04:38:42.784212"
+    "count": 4683,
+    "timestamp": "2026-11-29T05:13:25.629122"
   },
   "somaticwrapper": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:33.928677"
+    "timestamp": "2026-11-29T05:02:31.603450"
   },
   "openfold2": {
     "count": 0,
-    "timestamp": "2026-11-22T04:31:01.366594"
+    "timestamp": "2026-11-29T05:06:29.369090"
   },
   "sclet": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:16.662845"
+    "timestamp": "2026-11-29T05:11:11.980401"
   },
   "open-science": {
     "count": 158,
-    "timestamp": "2026-11-22T04:38:38.963811"
+    "timestamp": "2026-11-29T05:13:21.610657"
   },
   "ripple": {
     "count": 16,
-    "timestamp": "2026-11-22T04:38:40.883518"
+    "timestamp": "2026-11-29T05:13:23.831566"
   },
   "coral": {
     "count": 372,
-    "timestamp": "2026-11-22T04:36:37.277724"
+    "timestamp": "2026-11-29T05:11:31.232335"
   },
   "ballgown": {
     "count": 4,
-    "timestamp": "2026-11-22T04:24:11.664765"
+    "timestamp": "2026-11-29T05:00:20.601298"
   },
   "msamtools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:29:23.897667"
+    "timestamp": "2026-11-29T05:05:02.045649"
   },
   "crc_epi_scatac": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:42.539978"
+    "timestamp": "2026-11-29T05:09:46.555368"
   },
   "terra": {
     "count": 42,
-    "timestamp": "2026-11-22T04:35:46.681976"
+    "timestamp": "2026-11-29T05:10:44.388915"
   },
   "inspire": {
     "count": 191,
-    "timestamp": "2026-11-22T04:36:18.429134"
+    "timestamp": "2026-11-29T05:11:13.723485"
   },
   "aiev": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:44.092109"
+    "timestamp": "2026-11-29T05:13:26.806243"
   },
   "drug-discovery-graph-models": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:44.817332"
+    "timestamp": "2026-11-29T05:13:27.363865"
   },
   "mageri": {
     "count": 1,
-    "timestamp": "2026-11-22T04:24:47.339428"
+    "timestamp": "2026-11-29T05:00:57.939377"
   },
   "lrsim": {
     "count": 0,
-    "timestamp": "2026-11-22T04:26:13.404391"
+    "timestamp": "2026-11-29T05:02:14.287921"
   },
   "methylstar": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:59.316929"
+    "timestamp": "2026-11-29T05:03:47.499771"
   },
   "move": {
-    "count": 997,
-    "timestamp": "2026-11-22T04:31:30.528306"
+    "count": 999,
+    "timestamp": "2026-11-29T05:06:55.239647"
   },
   "marsilea": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:22.611010"
+    "timestamp": "2026-11-29T05:08:35.100709"
   },
   "madgen": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:52.626843"
+    "timestamp": "2026-11-29T05:11:44.342685"
   },
   "claude-trader": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:57.018934"
+    "timestamp": "2026-11-29T05:12:43.851452"
   },
   "migec": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:29.979414"
+    "timestamp": "2026-11-29T05:00:40.208597"
   },
   "micall": {
     "count": 0,
-    "timestamp": "2026-11-22T04:24:30.705070"
+    "timestamp": "2026-11-29T05:00:40.767999"
   },
   "commonmz": {
     "count": 0,
-    "timestamp": "2026-11-22T04:25:58.948695"
+    "timestamp": "2026-11-29T05:02:02.443049"
   },
   "metaboannotation": {
     "count": 2,
-    "timestamp": "2026-11-22T04:31:25.640437"
+    "timestamp": "2026-11-29T05:06:51.209216"
   },
   "metasbt": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:00.269963"
+    "timestamp": "2026-11-29T05:08:15.550823"
   },
   "nf-binder-design": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:51.283081"
+    "timestamp": "2026-11-29T05:11:43.235646"
   },
   "craftgrn": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:52.982052"
+    "timestamp": "2026-11-29T05:12:39.848601"
   },
   "digdigdig": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:28.555521"
+    "timestamp": "2026-11-29T05:13:12.330857"
   },
   "medaka": {
     "count": 161,
-    "timestamp": "2026-11-22T04:26:35.749803"
+    "timestamp": "2026-11-29T05:02:33.304635"
   },
   "spring": {
-    "count": 521,
-    "timestamp": "2026-11-22T04:27:21.212920"
+    "count": 522,
+    "timestamp": "2026-11-29T05:03:12.906715"
   },
   "crisprcastyper": {
     "count": 1,
-    "timestamp": "2026-11-22T04:30:01.203955"
+    "timestamp": "2026-11-29T05:05:36.103116"
   },
   "affinegaps": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:58.600364"
+    "timestamp": "2026-11-29T05:10:55.490821"
   },
   "claude-science-windows": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:41.597837"
+    "timestamp": "2026-11-29T05:13:24.452937"
   },
   "ezst": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:46.735953"
+    "timestamp": "2026-11-29T05:13:29.184524"
   },
   "dyb-pro": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:47.323585"
+    "timestamp": "2026-11-29T05:13:29.963950"
   },
   "aim-lab-orchestrator": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:48.199938"
+    "timestamp": "2026-11-29T05:13:30.521212"
   },
   "juicebox": {
     "count": 5,
-    "timestamp": "2026-11-22T04:24:45.292549"
+    "timestamp": "2026-11-29T05:00:56.274215"
   },
   "n2words": {
     "count": 0,
-    "timestamp": "2026-11-22T04:28:08.951310"
+    "timestamp": "2026-11-29T05:03:55.636633"
   },
   "itsxrust": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:07.623139"
+    "timestamp": "2026-11-29T05:12:53.150963"
   },
   "frigid": {
     "count": 5,
-    "timestamp": "2026-11-22T04:38:17.162952"
+    "timestamp": "2026-11-29T05:13:01.813890"
   },
   "ai-bioworkflow": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:23.696131"
+    "timestamp": "2026-11-29T05:13:07.609500"
   },
   "marinfold": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:24.876551"
+    "timestamp": "2026-11-29T05:13:08.814136"
   },
   "openscience": {
     "count": 5,
-    "timestamp": "2026-11-22T04:38:39.681096"
+    "timestamp": "2026-11-29T05:13:22.165334"
   },
   "foldingdiff": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:09.328102"
+    "timestamp": "2026-11-29T05:08:23.645489"
   },
   "chemtsv3": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:24.942692"
+    "timestamp": "2026-11-29T05:12:14.216833"
   },
   "3dcpath-datasets": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:16.443529"
+    "timestamp": "2026-11-29T05:13:01.243350"
   },
   "drug-discovery-agent-skills": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:46.120082"
+    "timestamp": "2026-11-29T05:13:28.554307"
   },
   "scikit-bio": {
     "count": 1,
-    "timestamp": "2026-11-22T04:24:23.857251"
+    "timestamp": "2026-11-29T05:00:31.281070"
   },
   "hiccompare": {
     "count": 3,
-    "timestamp": "2026-11-22T04:26:39.113020"
+    "timestamp": "2026-11-29T05:02:36.224849"
   },
   "groot": {
     "count": 4,
-    "timestamp": "2026-11-22T04:27:06.140224"
+    "timestamp": "2026-11-29T05:02:59.990449"
   },
   "alphapepttools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:43.046002"
+    "timestamp": "2026-11-29T05:11:36.440151"
   },
   "hcls-agent-skills": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:21.934230"
+    "timestamp": "2026-11-29T05:13:05.780405"
   },
   "dock-postprocess": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:49.501331"
+    "timestamp": "2026-11-29T05:13:31.640949"
   },
   "methylsig": {
     "count": 1,
-    "timestamp": "2026-11-22T04:25:04.832885"
+    "timestamp": "2026-11-29T05:01:12.565263"
   },
   "peptacular": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:01.599683"
+    "timestamp": "2026-11-29T05:09:08.413906"
   },
   "3d-ot": {
     "count": 1,
-    "timestamp": "2026-11-22T04:37:11.302688"
+    "timestamp": "2026-11-29T05:12:01.209790"
   },
   "binderflow": {
     "count": 1,
-    "timestamp": "2026-11-22T04:37:41.454788"
+    "timestamp": "2026-11-29T05:12:29.565680"
   },
   "deepspot2cell": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:48.332625"
+    "timestamp": "2026-11-29T05:12:35.825901"
   },
   "ragtag": {
     "count": 5,
-    "timestamp": "2026-11-22T04:29:47.079406"
+    "timestamp": "2026-11-29T05:05:23.498118"
   },
   "redeemr": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:25.566739"
+    "timestamp": "2026-11-29T05:07:45.575708"
   },
   "prostab": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:14.017962"
+    "timestamp": "2026-11-29T05:12:03.446644"
   },
   "encode-toolkit": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:11.300627"
+    "timestamp": "2026-11-29T05:12:56.641242"
   },
   "lipidomics-graph-audit": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:50.212677"
+    "timestamp": "2026-11-29T05:13:32.217197"
   },
   "ta.js": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:37.253640"
+    "timestamp": "2026-11-29T05:06:07.818486"
   },
   "varseek": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:34.156915"
+    "timestamp": "2026-11-29T05:11:28.213058"
   },
   "fastqpick": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:49.831395"
+    "timestamp": "2026-11-29T05:11:42.034502"
   },
   "coresearchgraph": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:05.969611"
+    "timestamp": "2026-11-29T05:11:56.690789"
   },
   "idiom": {
     "count": 3,
-    "timestamp": "2026-11-22T04:38:04.985556"
+    "timestamp": "2026-11-29T05:12:50.845785"
   },
   "easyhap": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:33.296251"
+    "timestamp": "2026-11-29T05:13:16.464341"
   },
   "vep-rs": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:48.786247"
+    "timestamp": "2026-11-29T05:13:31.082130"
   },
   "extremarank": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:51.581412"
+    "timestamp": "2026-11-29T05:13:33.521322"
   },
   "methyldackel": {
     "count": 1,
-    "timestamp": "2026-11-22T04:24:42.656615"
+    "timestamp": "2026-11-29T05:00:54.020184"
   },
   "skani": {
     "count": 3,
-    "timestamp": "2026-11-22T04:33:43.447655"
+    "timestamp": "2026-11-29T05:08:52.332493"
   },
   "stalign": {
     "count": 0,
-    "timestamp": "2026-11-22T04:34:14.953925"
+    "timestamp": "2026-11-29T05:09:21.219462"
   },
   "virtues": {
     "count": 16,
-    "timestamp": "2026-11-22T04:36:47.316226"
+    "timestamp": "2026-11-29T05:11:39.803672"
   },
   "delnx": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:29.663568"
+    "timestamp": "2026-11-29T05:12:18.705954"
   },
   "xeniumclean": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:35.208390"
+    "timestamp": "2026-11-29T05:13:18.136259"
   },
   "subread": {
     "count": 5,
-    "timestamp": "2026-11-22T04:30:13.491510"
+    "timestamp": "2026-11-29T05:05:47.118910"
   },
   "plm-blast": {
     "count": 0,
-    "timestamp": "2026-11-22T04:33:30.701499"
+    "timestamp": "2026-11-29T05:08:42.047044"
   },
   "delegate": {
     "count": 7,
-    "timestamp": "2026-11-22T04:34:14.192884"
+    "timestamp": "2026-11-29T05:09:20.667503"
   },
   "spacetracer": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:00.084445"
+    "timestamp": "2026-11-29T05:11:51.348208"
   },
   "stinr": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:02.695676"
+    "timestamp": "2026-11-29T05:11:53.753176"
   },
   "drug-discovery-skills": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:02.226957"
+    "timestamp": "2026-11-29T05:12:48.506628"
   },
   "kraken": {
     "count": 25,
-    "timestamp": "2026-11-22T04:38:09.515275"
+    "timestamp": "2026-11-29T05:12:54.828009"
   },
   "personal-genome-pipeline": {
     "count": 0,
@@ -5389,95 +5389,95 @@
   },
   "ergalicsstudio": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:45.401891"
+    "timestamp": "2026-11-29T05:13:27.994718"
   },
   "bioseqdb": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:50.808139"
+    "timestamp": "2026-11-29T05:13:32.872586"
   },
   "scmega": {
     "count": 0,
-    "timestamp": "2026-11-22T04:32:57.786222"
+    "timestamp": "2026-11-29T05:08:13.262391"
   },
   "tissue": {
-    "count": 27169,
-    "timestamp": "2026-11-22T04:34:19.170665"
+    "count": 27259,
+    "timestamp": "2026-11-29T05:09:24.752703"
   },
   "chromascope": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:55.065360"
+    "timestamp": "2026-11-29T05:10:51.939453"
   },
   "proteus": {
     "count": 96,
-    "timestamp": "2026-11-22T04:38:17.881360"
+    "timestamp": "2026-11-29T05:13:02.374920"
   },
   "rustscenic": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:20.038868"
+    "timestamp": "2026-11-29T05:13:04.113585"
   },
   "bioinformatics-agent-skills": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:54.378258"
+    "timestamp": "2026-11-29T05:13:35.777116"
   },
   "pyosp": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:32.522029"
+    "timestamp": "2026-11-29T05:06:03.810710"
   },
   "owngenome": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:15.719601"
+    "timestamp": "2026-11-29T05:13:00.667778"
   },
   "pig-pangenome": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:36.532049"
+    "timestamp": "2026-11-29T05:13:19.313026"
   },
   "brisc": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:43.371280"
+    "timestamp": "2026-11-29T05:13:26.179842"
   },
   "eo-overpass-predictor": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:53.488892"
+    "timestamp": "2026-11-29T05:13:35.206946"
   },
   "metamicrobiomer": {
     "count": 1,
-    "timestamp": "2026-11-22T04:27:10.409029"
+    "timestamp": "2026-11-29T05:03:03.577475"
   },
   "keggtools": {
     "count": 0,
-    "timestamp": "2026-11-22T04:30:46.015979"
+    "timestamp": "2026-11-29T05:06:15.846059"
   },
   "fastccc": {
     "count": 1,
-    "timestamp": "2026-11-22T04:36:07.336472"
+    "timestamp": "2026-11-29T05:11:03.111097"
   },
   "pyclustree": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:21.359727"
+    "timestamp": "2026-11-29T05:11:16.758702"
   },
   "colabfold-jax": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:35.462354"
+    "timestamp": "2026-11-29T05:11:29.393205"
   },
   "me-pma": {
     "count": 0,
-    "timestamp": "2026-11-22T04:37:08.747470"
+    "timestamp": "2026-11-29T05:11:58.978405"
   },
   "cytearc": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:52.893099"
+    "timestamp": "2026-11-29T05:13:34.651283"
   },
   "pymod": {
     "count": 2,
-    "timestamp": "2026-11-22T04:25:46.159519"
+    "timestamp": "2026-11-29T05:01:52.120338"
   },
   "tnbc-chemo": {
     "count": 0,
-    "timestamp": "2026-11-22T04:35:31.439091"
+    "timestamp": "2026-11-29T05:10:30.027789"
   },
   "scdnam-gpm": {
     "count": 0,
-    "timestamp": "2026-11-22T04:36:57.466970"
+    "timestamp": "2026-11-29T05:11:48.950066"
   },
   "chemdraw-mcp": {
     "count": 0,
@@ -5485,14 +5485,38 @@
   },
   "spatialscape": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:52.167639"
+    "timestamp": "2026-11-29T05:13:34.081671"
   },
   "pasta": {
     "count": 39,
-    "timestamp": "2026-11-22T04:38:54.977796"
+    "timestamp": "2026-11-29T05:13:36.339348"
   },
   "wolfram-alpha-pro-win": {
     "count": 0,
-    "timestamp": "2026-11-22T04:38:55.567872"
+    "timestamp": "2026-11-29T05:13:36.953547"
+  },
+  "itsxpress": {
+    "count": 0,
+    "timestamp": "2026-11-29T05:03:21.672294"
+  },
+  "galah": {
+    "count": 0,
+    "timestamp": "2026-11-29T05:05:12.368526"
+  },
+  "cesium_dev_kit": {
+    "count": 0,
+    "timestamp": "2026-11-29T05:09:18.868777"
+  },
+  "molcraftdiffusion": {
+    "count": 0,
+    "timestamp": "2026-11-29T05:12:42.716029"
+  },
+  "chempane": {
+    "count": 0,
+    "timestamp": "2026-11-29T05:13:13.511607"
+  },
+  "biosuite-ultra": {
+    "count": 0,
+    "timestamp": "2026-11-29T05:13:23.278625"
   }
 }
